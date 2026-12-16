@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>જય ગરવી ગુજરાત</title>
-<meta name="claude:search" content="A Gujarati daily e-paper website showing the latest two newspaper pages as large images, with page tabs, PDF download, WhatsApp and Facebook share buttons and an archive of past editions by date. Saffron and white newspaper-style site with a lion masthead logo and a weekly topic schedule. Also called an online newspaper, e-paper reader or digital edition.">
-<meta name="description" content="પરદેશમાં પણ દેશની વાત... ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજનું બે પાનાંનું ગુજરાતી ઈ-પેપર.">
+<meta name="claude:search" content="A Gujarati daily e-paper website showing newspaper pages as large images, with page tabs, PDF download, WhatsApp and Facebook share buttons and an archive of past editions by date. Saffron and white newspaper-style site with a lion masthead logo and a weekly topic schedule. Also called an online newspaper, e-paper reader or digital edition.">
+<meta name="description" content="પરદેશમાં પણ દેશની વાત... ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજનું ગુજરાતી ઈ-પેપર.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="જય ગરવી ગુજરાત — આજનું ઈ-પેપર">
-<meta property="og:description" content="પરદેશમાં પણ દેશની વાત... રોજનું બે પાનાંનું ગુજરાતી ઈ-પેપર.">
+<meta property="og:description" content="પરદેશમાં પણ દેશની વાત... રોજનું ગુજરાતી ઈ-પેપર.">
 <meta property="og:url" content="https://jaygarvigujarat.com/">
 <meta property="og:image" content="https://jaygarvigujarat.com/og.jpg">
 <link rel="icon" href="assets/icon.png">
@@ -107,10 +107,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
  </div>
 
  <div class="w">
-  <div class="tabs" role="group" aria-label="પાનું પસંદ કરો">
-   <button class="tab" id="t1" type="button" aria-pressed="true">પાનું ૧</button>
-   <button class="tab" id="t2" type="button" aria-pressed="false">પાનું ૨</button>
-  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="પાનું પસંદ કરો"></div>
   <div class="pages" id="pages" tabindex="0" aria-label="અંકનાં પાનાં"></div>
   <p class="note">પાનું મોટું વાંચવા તેના પર ટૅપ કરો.</p>
  </div>
@@ -127,7 +124,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
   <div class="w about">
    <div>
     <h2>અમારા વિશે</h2>
-    <p>જય ગરવી ગુજરાત ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજ સવારે પ્રગટ થતું બે પાનાંનું ગુજરાતી ઈ-પેપર છે.</p>
+    <p>જય ગરવી ગુજરાત ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજ સવારે પ્રગટ થતું ગુજરાતી ઈ-પેપર છે.</p>
     <p>પાનું ૧ પર વારના હિસાબે એક મુખ્ય વિષય, પાનું ૨ પર ગુજરાત, ભારત, ઑસ્ટ્રેલિયા અને વિશ્વના ટૂંકા સમાચાર તથા બજાર ભાવ. સાથે પંચાંગ અને રાશિફળ. માત્ર સકારાત્મક અને ઉપયોગી સમાચાર.</p>
    </div>
    <div class="who">
@@ -160,7 +157,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
 const GD='૦૧૨૩૪૫૬૭૮૯', gd=s=>String(s).replace(/\d/g,d=>GD[d]);
 const MON=['જાન્યુઆરી','ફેબ્રુઆરી','માર્ચ','એપ્રિલ','મે','જૂન','જુલાઈ','ઑગસ્ટ','સપ્ટેમ્બર','ઑક્ટોબર','નવેમ્બર','ડિસેમ્બર'];
 const WD=['રવિવાર','સોમવાર','મંગળવાર','બુધવાર','ગુરુવાર','શુક્રવાર','શનિવાર'];
-const TOP={'Finance':['નાણાં અને બજાર','#17643a'],'Indian History':['ભારતીય ઇતિહાસ','#8a4513'],'Bollywood':['બૉલીવુડ અને મનોરંજન','#a3165a'],'Sports':['રમતગમત','#b3121b'],'World Affairs':['વિશ્વ સમાચાર','#13294b'],'Commodities':['કૉમોડિટી બજાર','#9a6b00'],'Public Interest':['જનહિત અને ઉપયોગી માહિતી','#d35f08']};
+const TOP={'Finance':['નાણાં અને બજાર','#17643a'],'Indian History':['ભારતીય ઇતિહાસ','#8a4513'],'Bollywood':['બૉલીવુડ અને મનોરંજન','#a3165a'],'Sports':['રમતગમત','#b3121b'],'World Affairs':['વિશ્વ સમાચાર','#13294b'],'Commodities':['કૉમોડિટી બજાર','#9a6b00'],'Public Interest':['જનહિત અને ઉપયોગી માહિતી','#d35f08'],'Innovation':['ઇનોવેશન','#087786']};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const enc=p=>String(p).split('/').map(encodeURIComponent).join('/');
@@ -168,7 +165,8 @@ const dt=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const label=s=>{const t=dt(s);return `${WD[t.getDay()]}, ${gd(t.getDate())} ${MON[t.getMonth()]} ${gd(t.getFullYear())}`};
 const topic=e=>TOP[e.topic]||[e.topic||'','#1b1a17'];
 const pages=$('#pages');
-let eds=[], cur=null;
+const tabs=$('#tabs');
+let eds=[], cur=null, activePage=0;
 
 function link(e){return location.href.split('#')[0]+'#'+e.date}
 
@@ -182,10 +180,11 @@ function show(){
   $('#title').textContent=label(e.date);
   const c=$('#topic'); c.textContent=tg; c.style.setProperty('--c',col); c.hidden=!tg;
   document.title='જય ગરવી ગુજરાત — '+label(e.date);
-  const pg=[[e.p1,'પાનું ૧',tg],[e.p2,'પાનું ૨','આજના સમાચાર']].filter(p=>p[0]);
-  pages.innerHTML=pg.map(([src,n,sub],i)=>`<figure class="pg"><a href="${esc(enc(src))}" target="_blank" rel="noopener"><img src="${esc(enc(src))}" alt="${esc(n+' — '+label(e.date))}" width="1536" height="2048" ${i?'loading="lazy"':''}></a><figcaption><b>${esc(n)}</b><span>${esc(sub)}</span></figcaption></figure>`).join('');
+  const sources=Array.isArray(e.pages)?e.pages:[e.p1,e.p2].filter(Boolean);
+  const pg=sources.map((src,i)=>[src,`પાનું ${gd(i+1)}`]);
+  pages.innerHTML=pg.map(([src,n],i)=>`<figure class="pg" id="page-${i+1}"><a href="${esc(enc(src))}" target="_blank" rel="noopener"><img src="${esc(enc(src))}" alt="${esc(n+' — '+label(e.date))}" width="1536" height="2048" ${i?'loading="lazy"':''}></a><figcaption><b>${esc(n)}</b><span>${esc(tg)}</span></figcaption></figure>`).join('');
+  tabs.innerHTML=pg.map(([,n],i)=>`<button class="tab" type="button" aria-controls="page-${i+1}" aria-pressed="${i===0}">${esc(n)}</button>`).join('');
   pages.scrollLeft=0; mark(0);
-  $('#t2').hidden=pg.length<2;
   const pdf=$('#pdf'); pdf.hidden=!e.pdf; if(e.pdf) pdf.href=enc(e.pdf);
   const url=link(e);
   $('#wa').href='https://wa.me/?text='+encodeURIComponent('જય ગરવી ગુજરાત — '+label(e.date)+'\n'+url);
@@ -201,12 +200,11 @@ function archive(){
   $('#arch').innerHTML=groups.map(g=>`<h3>${esc(g.k)}</h3><div class="eds">${g.items.map(e=>{const t=dt(e.date),[tg,col]=topic(e);return `<a class="ed" href="#${esc(e.date)}" data-d="${esc(e.date)}" style="--c:${esc(col)}"><b>${gd(t.getDate())}</b><span>${esc(WD[t.getDay()])}</span><span>${esc(tg)}</span></a>`}).join('')}</div>`).join('');
 }
 
-function mark(i){$('#t1').setAttribute('aria-pressed',i===0);$('#t2').setAttribute('aria-pressed',i===1)}
-function go(i){pages.scrollTo({left:i*pages.clientWidth,behavior:'smooth'});mark(i)}
-$('#t1').addEventListener('click',()=>go(0));
-$('#t2').addEventListener('click',()=>go(1));
+function mark(i){activePage=i;tabs.querySelectorAll('.tab').forEach((tab,index)=>tab.setAttribute('aria-pressed',String(index===i)))}
+function go(i){const max=pages.children.length-1;if(max<0)return;const next=Math.max(0,Math.min(i,max));pages.scrollTo({left:next*pages.clientWidth,behavior:'smooth'});mark(next)}
+tabs.addEventListener('click',ev=>{const tab=ev.target.closest('.tab');if(tab)go([...tabs.children].indexOf(tab))});
 pages.addEventListener('scroll',()=>{if(pages.clientWidth) mark(Math.round(pages.scrollLeft/pages.clientWidth))},{passive:true});
-pages.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(0)});
+pages.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(activePage+1);if(ev.key==='ArrowLeft')go(activePage-1)});
 $('#copy').addEventListener('click',ev=>{
   if(!cur) return;
   const b=ev.currentTarget, url=link(cur);

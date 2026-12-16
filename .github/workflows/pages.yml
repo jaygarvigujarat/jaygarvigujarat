@@ -21,7 +21,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - name: Build site and edition list
-        run: python3 scripts/build_site.py
+        run: |
+          mkdir -p _site/assets _site/editions
+          cp index.html editions.json CNAME _site/
+          cp icon.png jgg_logo.png _site/assets/
+          cp editions/*.jpg _site/editions/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
