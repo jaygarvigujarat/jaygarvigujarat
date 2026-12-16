@@ -47,6 +47,14 @@ h1{font:800 clamp(26px,4.4vw,44px)/1.08 'Baloo Bhai 2',sans-serif;margin:2px 0 8
 .tabs{display:none;gap:8px;padding-top:16px}
 .tab{flex:1;min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;font:600 16px 'Hind Vadodara',sans-serif;cursor:pointer}
 .tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.reader-nav{display:flex;align-items:center;justify-content:center;gap:10px;padding-top:12px}
+.reader-nav .btn{min-width:150px}
+.reader-nav .btn:disabled{opacity:.45;cursor:not-allowed}
+.pg-turn{position:relative}
+.pg-turn.next{-webkit-animation:page-turn-next .32s ease-out;animation:page-turn-next .32s ease-out}
+.pg-turn.prev{-webkit-animation:page-turn-prev .32s ease-out;animation:page-turn-prev .32s ease-out}
+@keyframes page-turn-next{from{opacity:.35;transform:perspective(1000px) rotateY(-8deg) translateX(18px)}to{opacity:1;transform:none}}
+@keyframes page-turn-prev{from{opacity:.35;transform:perspective(1000px) rotateY(8deg) translateX(-18px)}to{opacity:1;transform:none}}
 .pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding-block:20px 8px}
 .pg{margin:0;background:var(--soft);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .pg img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#fbf8f2}
@@ -109,7 +117,11 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
  <div class="w">
   <div class="tabs" id="tabs" role="group" aria-label="પાનું પસંદ કરો"></div>
   <div class="pages" id="pages" tabindex="0" aria-label="અંકનાં પાનાં"></div>
-  <p class="note">પાનું મોટું વાંચવા તેના પર ટૅપ કરો.</p>
+  <div class="reader-nav" aria-label="પાનાં ફેરવવાનું નિયંત્રણ">
+   <button class="btn l" id="prev-page" type="button" aria-label="પહેલાં પાનું">← પહેલાંનું</button>
+   <button class="btn" id="next-page" type="button" aria-label="આગલું પાનું">આગલું →</button>
+  </div>
+  <p class="note">આગળ/પાછળના બટનથી, Arrow key વડે અથવા મોજાઈલ પર Swipe કરીને પાનું ફેરવો. મોટું વાંચવા પાનાં પર ટૅપ કરો.</p>
  </div>
 
  <section class="sec" id="sumsec" hidden>
@@ -182,7 +194,7 @@ function show(){
   document.title='જય ગરવી ગુજરાત — '+label(e.date);
   const sources=Array.isArray(e.pages)?e.pages:[e.p1,e.p2].filter(Boolean);
   const pg=sources.map((src,i)=>[src,`પાનું ${gd(i+1)}`]);
-  pages.innerHTML=pg.map(([src,n],i)=>`<figure class="pg" id="page-${i+1}"><a href="${esc(enc(src))}" target="_blank" rel="noopener"><img src="${esc(enc(src))}" alt="${esc(n+' — '+label(e.date))}" width="1536" height="2048" ${i?'loading="lazy"':''}></a><figcaption><b>${esc(n)}</b><span>${esc(tg)}</span></figcaption></figure>`).join('');
+  pages.innerHTML=pg.map(([src,n],i)=>`<figure class="pg pg-turn" id="page-${i+1}"><a href="${esc(enc(src))}" target="_blank" rel="noopener"><img src="${esc(enc(src))}" alt="${esc(n+' — '+label(e.date))}" width="1536" height="2048" ${i?'loading="lazy"':''}></a><figcaption><b>${esc(n)}</b><span>${esc(tg)}</span></figcaption></figure>`).join('');
   tabs.innerHTML=pg.map(([,n],i)=>`<button class="tab" type="button" aria-controls="page-${i+1}" aria-pressed="${i===0}">${esc(n)}</button>`).join('');
   pages.scrollLeft=0; mark(0);
   const pdf=$('#pdf'); pdf.hidden=!e.pdf; if(e.pdf) pdf.href=enc(e.pdf);
@@ -200,11 +212,55 @@ function archive(){
   $('#arch').innerHTML=groups.map(g=>`<h3>${esc(g.k)}</h3><div class="eds">${g.items.map(e=>{const t=dt(e.date),[tg,col]=topic(e);return `<a class="ed" href="#${esc(e.date)}" data-d="${esc(e.date)}" style="--c:${esc(col)}"><b>${gd(t.getDate())}</b><span>${esc(WD[t.getDay()])}</span><span>${esc(tg)}</span></a>`}).join('')}</div>`).join('');
 }
 
-function mark(i){activePage=i;tabs.querySelectorAll('.tab').forEach((tab,index)=>tab.setAttribute('aria-pressed',String(index===i)))}
-function go(i){const max=pages.children.length-1;if(max<0)return;const next=Math.max(0,Math.min(i,max));pages.scrollTo({left:next*pages.clientWidth,behavior:'smooth'});mark(next)}
+function mark(i){
+  activePage=i;
+  tabs.querySelectorAll('.tab').forEach((tab,index)=>tab.setAttribute('aria-pressed',String(index===i)));
+  $('#prev-page').disabled=i===0;
+  $('#next-page').disabled=i===pages.children.length-1;
+}
+function go(i,direction){
+  const max=pages.children.length-1;
+  if(max<0)return;
+  const next=Math.max(0,Math.min(i,max));
+  const target=pages.children[next];
+  if(!target)return;
+  if(matchMedia('(max-width:760px)').matches){
+    pages.scrollTo({left:target.offsetLeft-pages.offsetLeft,behavior:'smooth'});
+  }else{
+    target.scrollIntoView({behavior:'smooth',block:'center',inline:'start'});
+  }
+  target.classList.remove('next','prev');
+  void target.offsetWidth;
+  target.classList.add(direction||(next>activePage?'next':'prev'));
+  mark(next);
+}
 tabs.addEventListener('click',ev=>{const tab=ev.target.closest('.tab');if(tab)go([...tabs.children].indexOf(tab))});
-pages.addEventListener('scroll',()=>{if(pages.clientWidth) mark(Math.round(pages.scrollLeft/pages.clientWidth))},{passive:true});
-pages.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(activePage+1);if(ev.key==='ArrowLeft')go(activePage-1)});
+$('#prev-page').addEventListener('click',()=>go(activePage-1,'prev'));
+$('#next-page').addEventListener('click',()=>go(activePage+1,'next'));
+let touchStartX=0,touchStartY=0;
+pages.addEventListener('touchstart',ev=>{
+  const touch=ev.changedTouches[0];
+  touchStartX=touch.clientX;touchStartY=touch.clientY;
+},{passive:true});
+pages.addEventListener('touchend',ev=>{
+  const touch=ev.changedTouches[0];
+  const dx=touch.clientX-touchStartX,dy=touch.clientY-touchStartY;
+  if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))go(activePage+(dx<0?1:-1),dx<0?'next':'prev');
+},{passive:true});
+pages.addEventListener('scroll',()=>{
+  if(matchMedia('(max-width:760px)').matches&&pages.children.length){
+    let closest=0, distance=Infinity;
+    [...pages.children].forEach((page,i)=>{
+      const d=Math.abs(page.offsetLeft-pages.offsetLeft-pages.scrollLeft);
+      if(d<distance){distance=d;closest=i}
+    });
+    mark(closest);
+  }
+},{passive:true});
+pages.addEventListener('keydown',ev=>{
+  if(ev.key==='ArrowRight'){ev.preventDefault();go(activePage+1,'next')}
+  if(ev.key==='ArrowLeft'){ev.preventDefault();go(activePage-1,'prev')}
+});
 $('#copy').addEventListener('click',ev=>{
   if(!cur) return;
   const b=ev.currentTarget, url=link(cur);
