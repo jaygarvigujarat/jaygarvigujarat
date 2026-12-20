@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-21",
+  "topic": "Finance",
+  "pdf": "editions/2026-12-21.pdf",
+  "pages": [
+   "editions/2026-12-21-page-1.jpg",
+   "editions/2026-12-21-page-2.jpg",
+   "editions/2026-12-21-page-3.jpg",
+   "editions/2026-12-21-page-4.jpg",
+   "editions/2026-12-21-page-5.jpg"
+  ]
+ },
+ {
   "date": "2026-12-20",
   "topic": "Public Interest",
   "pdf": "editions/2026-12-20.pdf",
