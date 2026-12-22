@@ -41,7 +41,7 @@ h1{font:800 clamp(26px,4.4vw,44px)/1.08 'Baloo Bhai 2',sans-serif;margin:2px 0 8
 .chip{display:inline-block;background:#fff;color:var(--c,#1b1a17);font:600 15px/1 'Hind Vadodara',sans-serif;padding:8px 12px;border-radius:999px}
 .acts{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;border:0;background:#1b1a17;color:#fff;font:600 16px 'Hind Vadodara',sans-serif;text-decoration:none;cursor:pointer}
-.btn.l{background:#fff;color:#1b1a17}
+.btn.l{background:#fff;color:#1b1a17}.ihelp{flex-basis:100%;display:grid;gap:6px;background:#fff;color:#1b1a17;border-radius:8px;padding:12px 14px;font-size:16px;line-height:1.5}.ihelp[hidden]{display:none}
 .btn:focus-visible,.tab:focus-visible,.ed:focus-visible,nav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .bar .btn:focus-visible{outline-color:#fff}
 .tabs{display:none;gap:8px;padding-top:16px}
@@ -112,7 +112,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
     <a class="btn l" id="pdf" href="#" hidden>PDF ડાઉનલોડ</a>
     <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp પર શૅર</a>
     <a class="btn" id="fb" href="#" target="_blank" rel="noopener">Facebook પર શૅર</a>
-    <button class="btn l" id="copy" type="button">લિંક કૉપી કરો</button>
+    <button class="btn l" id="copy" type="button">લિંક કૉપી કરો</button><button class="btn" id="install" type="button">📲 એપ ઇન્સ્ટૉલ કરો</button><div class="ihelp" id="ihelp" hidden><b>ફોનમાં એપ કેવી રીતે ઉમેરશો</b><span><b>Android (Chrome):</b> ઉપર જમણે ⋮ (ત્રણ ટપકાં) દબાવો → "Add to home screen" અથવા "Install app" → Install.</span><span><b>iPhone (Safari):</b> નીચે Share બટન દબાવો → "Add to Home Screen" → Add.</span><span>WhatsApp કે Facebookમાં ખૂલ્યું હોય તો પહેલાં ⋮ દબાવી "Open in Chrome" પસંદ કરો (iPhoneમાં Safariમાં ખોલો).</span></div>
    </div>
   </div>
  </div>
@@ -281,5 +281,5 @@ fetch('editions.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]
 });
 }
 </script>
-<script data-goatcounter="https://jaygarvigujarat.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body>
+<script data-goatcounter="https://jaygarvigujarat.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>(function(){var b=document.getElementById('install'),h=document.getElementById('ihelp'),ev=null;if(!b||!h)return;if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){b.hidden=true;return}addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e});addEventListener('appinstalled',function(){b.hidden=true;h.hidden=true});b.addEventListener('click',function(){if(ev){ev.prompt();ev.userChoice.then(function(){ev=null})}else{h.hidden=!h.hidden;if(!h.hidden)h.scrollIntoView({block:'nearest'})}});function app(){if(location.hash==='#app'){h.hidden=false;b.scrollIntoView({block:'center'})}}addEventListener('hashchange',app);app()})();</script></body>
 </html>
