@@ -1,0 +1,20 @@
+{
+ "name": "જય ગરવી ગુજરાત — દૈનિક ગુજરાતી ઈ-પેપર",
+ "short_name": "ગરવી ગુજરાત",
+ "description": "પરદેશમાં પણ દેશની વાત... ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજનું ગુજરાતી ઈ-પેપર.",
+ "lang": "gu",
+ "id": "/",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#e4570f",
+ "icons": [
+  {
+   "src": "/icon.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
