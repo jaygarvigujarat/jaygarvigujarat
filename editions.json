@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "pdf": "editions/2026-12-24.pdf",
+  "pages": [
+   "editions/2026-12-24-page-1.jpg",
+   "editions/2026-12-24-page-2.jpg",
+   "editions/2026-12-24-page-3.jpg",
+   "editions/2026-12-24-page-4.jpg",
+   "editions/2026-12-24-page-5.jpg"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "topic": "Bollywood",
   "pdf": "editions/2026-12-23.pdf",
