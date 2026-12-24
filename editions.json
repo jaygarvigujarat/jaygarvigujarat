@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-25",
+  "topic": "World Affairs",
+  "pdf": "editions/2026-12-25.pdf",
+  "pages": [
+   "editions/2026-12-25-page-1.jpg",
+   "editions/2026-12-25-page-2.jpg",
+   "editions/2026-12-25-page-3.jpg",
+   "editions/2026-12-25-page-4.jpg",
+   "editions/2026-12-25-page-5.jpg",
+   "editions/2026-12-25-page-6.jpg"
+  ]
+ },
+ {
   "date": "2026-12-24",
   "topic": "Sports",
   "pdf": "editions/2026-12-24.pdf",
