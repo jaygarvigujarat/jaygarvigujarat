@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-26",
+  "topic": "Commodities",
+  "pdf": "editions/2026-12-26.pdf",
+  "pages": [
+   "editions/2026-12-26-page-1.jpg",
+   "editions/2026-12-26-page-2.jpg",
+   "editions/2026-12-26-page-3.jpg",
+   "editions/2026-12-26-page-4.jpg",
+   "editions/2026-12-26-page-5.jpg",
+   "editions/2026-12-26-page-6.jpg",
+   "editions/2026-12-26-page-7.jpg"
+  ]
+ },
+ {
   "date": "2026-12-25",
   "topic": "World Affairs",
   "pdf": "editions/2026-12-25.pdf",
