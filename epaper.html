@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>જય ગરવી ગુજરાત ઈ-પેપર</title>
+<meta name="claude:search" content="A Gujarati daily e-paper website showing newspaper pages as large images, with page tabs, PDF download, WhatsApp and Facebook share buttons and an archive of past editions by date. Saffron and white newspaper-style site with a lion masthead logo and a weekly topic schedule. Also called an online newspaper, e-paper reader or digital edition.">
+<meta name="description" content="પરદેશમાં પણ દેશની વાત... ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજનું ગુજરાતી ઈ-પેપર.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="જય ગરવી ગુજરાત — આજનું ઈ-પેપર">
+<meta property="og:description" content="પરદેશમાં પણ દેશની વાત... રોજનું ગુજરાતી ઈ-પેપર.">
+<meta property="og:url" content="https://www.jaygarvigujarat.com/epaper.html">
+<meta property="og:image" content="https://jaygarvigujarat.com/jgg_logo.png">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#e4570f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ગરવી ગુજરાત">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@600;800&family=Hind+Vadodara:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1b1a17,#f3efe8);--soft:light-dark(#f7f2ea,#211d19);--line:light-dark(#e6dccb,#3a332b);--mut:light-dark(#5d5a53,#bdb5a8);--sf:#e4570f;--sfd:light-dark(#b8430a,#ff8a4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Hind Vadodara','Noto Sans Gujarati',system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw,env(safe-area-inset-left,0px))}
+header{background:#fff;color:#1b1a17;border-bottom:5px solid var(--sf)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:12px;flex-wrap:wrap}
+header img{height:clamp(56px,10vw,92px);width:auto}
+.hd{text-align:end;font-size:15px;line-height:1.45;color:#5d5a53}
+.hd b{display:block;font:800 20px/1.2 'Baloo Bhai 2',sans-serif;color:#b8430a}
+nav{display:flex;gap:18px;font-weight:600;font-size:16px}
+nav a{text-decoration:none;border-bottom:2px solid transparent;padding-block:8px}
+nav a:hover{border-color:var(--sf)}
+.bar{background:var(--sf);color:#fff}
+.bar .w{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-block:16px}
+.ttl{flex:1 1 340px}
+.ttl small{display:block;font-size:15px;opacity:.95}
+h1{font:800 clamp(26px,4.4vw,44px)/1.08 'Baloo Bhai 2',sans-serif;margin:2px 0 8px}
+.chip{display:inline-block;background:#fff;color:var(--c,#1b1a17);font:600 15px/1 'Hind Vadodara',sans-serif;padding:8px 12px;border-radius:999px}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;border:0;background:#1b1a17;color:#fff;font:600 16px 'Hind Vadodara',sans-serif;text-decoration:none;cursor:pointer}
+.btn.l{background:#fff;color:#1b1a17}.ihelp{flex-basis:100%;display:grid;gap:6px;background:#fff;color:#1b1a17;border-radius:8px;padding:12px 14px;font-size:16px;line-height:1.5}.ihelp[hidden]{display:none}
+.btn:focus-visible,.tab:focus-visible,.ed:focus-visible,nav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.bar .btn:focus-visible{outline-color:#fff}
+.tabs{display:none;gap:8px;padding-top:16px}
+.tab{flex:1;min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;font:600 16px 'Hind Vadodara',sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.reader-nav{display:flex;align-items:center;justify-content:center;gap:10px;padding-top:12px}
+.reader-nav .btn{min-width:150px}
+.reader-nav .btn:disabled{opacity:.45;cursor:not-allowed}
+.pg-turn{position:relative}
+.pg-turn.next{-webkit-animation:page-turn-next .32s ease-out;animation:page-turn-next .32s ease-out}
+.pg-turn.prev{-webkit-animation:page-turn-prev .32s ease-out;animation:page-turn-prev .32s ease-out}
+@keyframes page-turn-next{from{opacity:.35;transform:perspective(1000px) rotateY(-8deg) translateX(18px)}to{opacity:1;transform:none}}
+@keyframes page-turn-prev{from{opacity:.35;transform:perspective(1000px) rotateY(8deg) translateX(-18px)}to{opacity:1;transform:none}}
+.pages{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding-block:20px 8px}
+.pg{margin:0;background:var(--soft);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.pg:not(.is-active){display:none}
+.pg.is-active{width:100%;max-width:760px;margin-inline:auto}
+.pg img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#fbf8f2}
+.pg figcaption{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;font-size:15px;color:var(--mut)}
+.pg figcaption b{color:var(--ink)}
+.note{font-size:14px;color:var(--mut);margin:6px 0 0}
+@media(max-width:760px){
+ .tabs{display:flex}
+ .pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none}
+ .pg:not(.is-active){display:block}
+ .pg{display:block;flex:0 0 100%;max-width:none;margin:0;scroll-snap-align:start}
+ .hd{text-align:start}
+}
+.sec{padding-block:clamp(28px,4vw,56px);border-top:1px solid var(--line)}
+h2{font:800 clamp(24px,3vw,34px)/1.1 'Baloo Bhai 2',sans-serif;margin:0 0 16px}
+.sum{white-space:pre-line;background:var(--soft);border-left:6px solid var(--sf);padding:16px 18px;border-radius:4px;max-width:72ch;margin:0}
+.arch h3{font:600 17px 'Hind Vadodara',sans-serif;color:var(--mut);margin:22px 0 10px}
+.eds{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ed{display:block;text-decoration:none;background:var(--soft);border:1px solid var(--line);border-top:6px solid var(--c,#1b1a17);border-radius:6px;padding:10px 12px}
+.ed b{display:block;font:800 30px/1 'Baloo Bhai 2',sans-serif}
+.ed span{display:block;font-size:14px;line-height:1.35;color:var(--mut);margin-top:4px}
+.ed[aria-current=true]{outline:3px solid var(--sf);outline-offset:1px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 40px;align-items:start}
+.about p{margin:0 0 12px;max-width:62ch}
+.who{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.who b{font:800 22px/1.2 'Baloo Bhai 2',sans-serif;display:block}
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:18px}
+.day{border-top:6px solid var(--c);background:var(--soft);padding:8px 10px;border-radius:4px;font-size:15px;line-height:1.4}
+.day b{display:block;font-size:16px}
+.day.p2{--c:#13294b}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+footer{background:#1b1a17;color:#f3efe8;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:22px}
+.empty{padding:40px 0;font-size:18px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="w">
+  <a href="./" aria-label="જય ગરવી ગુજરાત — મુખ્ય પાનું"><img src="jgg_logo.png" alt="જય ગરવી ગુજરાત — પરદેશમાં પણ દેશની વાત..." width="1200" height="402"></a>
+  <div class="hd"><b>દૈનિક ગુજરાતી ઈ-પેપર</b>ઑસ્ટ્રેલિયાથી, ગુજરાતીઓ માટે
+   <nav aria-label="વિભાગો"><a href="./">સમાચાર</a><a href="#ank">આજનો અંક</a><a href="#juna">જૂના અંકો</a><a href="#vishe">અમારા વિશે</a></nav>
+  </div>
+ </div>
+</header>
+
+<main>
+ <div class="bar" id="ank">
+  <div class="w">
+   <div class="ttl"><small id="kind">તાજો અંક</small><h1 id="title">અંક લોડ થાય છે…</h1><span class="chip" id="topic" hidden></span></div>
+   <div class="acts">
+    <a class="btn l" id="old" href="#juna">📅 જૂના અંકો</a>
+    <a class="btn l" id="pdf" href="#" hidden>PDF ડાઉનલોડ</a>
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp પર શૅર</a>
+    <a class="btn" id="fb" href="#" target="_blank" rel="noopener">Facebook પર શૅર</a>
+    <button class="btn l" id="copy" type="button">લિંક કૉપી કરો</button><button class="btn" id="install" type="button">📲 એપ ઇન્સ્ટૉલ કરો</button><div class="ihelp" id="ihelp" hidden><b>ફોનમાં એપ કેવી રીતે ઉમેરશો</b><span><b>Android (Chrome):</b> ઉપર જમણે ⋮ (ત્રણ ટપકાં) દબાવો → "Add to home screen" અથવા "Install app" → Install.</span><span><b>iPhone (Safari):</b> નીચે Share બટન દબાવો → "Add to Home Screen" → Add.</span><span>WhatsApp કે Facebookમાં ખૂલ્યું હોય તો પહેલાં ⋮ દબાવી "Open in Chrome" પસંદ કરો (iPhoneમાં Safariમાં ખોલો).</span></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="w">
+  <div class="tabs" id="tabs" role="group" aria-label="પાનું પસંદ કરો"></div>
+  <div class="pages" id="pages" tabindex="0" aria-label="અંકનાં પાનાં"></div>
+  <div class="reader-nav" aria-label="પાનાં ફેરવવાનું નિયંત્રણ">
+   <button class="btn l" id="prev-page" type="button" aria-label="પહેલાં પાનું">← પહેલાંનું</button>
+   <span id="page-count" aria-live="polite"></span>
+   <button class="btn" id="next-page" type="button" aria-label="આગલું પાનું">આગલું →</button>
+  </div>
+  <p class="note">આગળ/પાછળના બટનથી, Arrow key વડે અથવા મોજાઈલ પર Swipe કરીને પાનું ફેરવો. મોટું વાંચવા પાનાં પર ટૅપ કરો.</p>
+ </div>
+
+ <section class="sec" id="sumsec" hidden>
+  <div class="w"><h2>આ અંકમાં</h2><p class="sum" id="sum"></p></div>
+ </section>
+
+ <section class="sec arch" id="juna">
+  <div class="w"><h2>જૂના અંકો</h2><div id="arch"></div></div>
+ </section>
+
+ <section class="sec" id="vishe">
+  <div class="w about">
+   <div>
+    <h2>અમારા વિશે</h2>
+    <p>જય ગરવી ગુજરાત ઑસ્ટ્રેલિયામાં વસતા ગુજરાતીઓ માટે રોજ સવારે પ્રગટ થતું ગુજરાતી ઈ-પેપર છે.</p>
+    <p>દરરોજ સવારે નવો અંક. પહેલા પાને વારના હિસાબે એક મુખ્ય વિષય; અંદરનાં પાનાં પર ગુજરાત, ભારત, ઑસ્ટ્રેલિયા અને વિશ્વના સમાચાર, બજાર ભાવ, આજના દિવસનો ઇતિહાસ, ભારતીય રાજકારણ, પંચાંગ અને રાશિફળ. માત્ર સકારાત્મક અને ઉપયોગી સમાચાર.</p>
+   </div>
+   <div class="who">
+    <span>તંત્રી</span><b>યજુવેન્દ્રસિંહ પરમાર</b>
+    <span>સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</span><br>
+    <span>સંપર્ક: <a href="mailto:jaygarvig@gmail.com">jaygarvig@gmail.com</a></span>
+   </div>
+  </div>
+  <div class="w">
+   <div class="week">
+    <div class="day" style="--c:#17643a"><b>સોમવાર</b>નાણાં અને બજાર</div>
+    <div class="day" style="--c:#8a4513"><b>મંગળવાર</b>ભારતીય ઇતિહાસ</div>
+    <div class="day" style="--c:#a3165a"><b>બુધવાર</b>બૉલીવુડ અને મનોરંજન</div>
+    <div class="day" style="--c:#b3121b"><b>ગુરુવાર</b>રમતગમત</div>
+    <div class="day" style="--c:#13294b"><b>શુક્રવાર</b>વિશ્વ સમાચાર</div>
+    <div class="day" style="--c:#9a6b00"><b>શનિવાર</b>કૉમોડિટી બજાર</div>
+    <div class="day" style="--c:#d35f08"><b>રવિવાર</b>જનહિત અને ઉપયોગી માહિતી</div>
+    <div class="day p2"><b>દરરોજ</b>આજના સમાચાર, વિશ્વ, ભારત અને ગુજરાત, બજાર ભાવ</div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="w"><span>© જય ગરવી ગુજરાત · પરદેશમાં પણ દેશની વાત...</span><span>તંત્રી: યજુવેન્દ્રસિંહ પરમાર · jaygarvig@gmail.com</span></div>
+</footer>
+
+<script>
+{
+const GD='૦૧૨૩૪૫૬૭૮૯', gd=s=>String(s).replace(/\d/g,d=>GD[d]);
+const MON=['જાન્યુઆરી','ફેબ્રુઆરી','માર્ચ','એપ્રિલ','મે','જૂન','જુલાઈ','ઑગસ્ટ','સપ્ટેમ્બર','ઑક્ટોબર','નવેમ્બર','ડિસેમ્બર'];
+const WD=['રવિવાર','સોમવાર','મંગળવાર','બુધવાર','ગુરુવાર','શુક્રવાર','શનિવાર'];
+const TOP={'Finance':['નાણાં અને બજાર','#17643a'],'Indian History':['ભારતીય ઇતિહાસ','#8a4513'],'Bollywood':['બૉલીવુડ અને મનોરંજન','#a3165a'],'Sports':['રમતગમત','#b3121b'],'World Affairs':['વિશ્વ સમાચાર','#13294b'],'Commodities':['કૉમોડિટી બજાર','#9a6b00'],'Public Interest':['જનહિત અને ઉપયોગી માહિતી','#d35f08'],'Innovation':['ઇનોવેશન','#087786']};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const enc=p=>String(p).split('/').map(encodeURIComponent).join('/');
+const dt=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const label=s=>{const t=dt(s);return `${WD[t.getDay()]}, ${gd(t.getDate())} ${MON[t.getMonth()]} ${gd(t.getFullYear())}`};
+const topic=e=>TOP[e.topic]||[e.topic||'','#1b1a17'];
+const pages=$('#pages');
+const tabs=$('#tabs');
+let eds=[], cur=null, activePage=0;
+
+function link(e){return location.href.split('#')[0]+'#'+e.date}
+
+function show(){
+  if(!eds.length) return;
+  const h=decodeURIComponent(location.hash.slice(1));
+  const e=eds.find(x=>x.date===h)||eds[0];
+  cur=e;
+  const [tg,col]=topic(e), latest=e===eds[0];
+  $('#kind').textContent=latest?'તાજો અંક':'જૂનો અંક';
+  $('#title').textContent=label(e.date);
+  const c=$('#topic'); c.textContent=tg; c.style.setProperty('--c',col); c.hidden=!tg;
+  document.title='જય ગરવી ગુજરાત — '+label(e.date);
+  const sources=Array.isArray(e.pages)?e.pages:[e.p1,e.p2].filter(Boolean);
+  const pg=sources.map((src,i)=>[src,`પાનું ${gd(i+1)}`]);
+  pages.innerHTML=pg.map(([src,n],i)=>`<figure class="pg pg-turn" id="page-${i+1}"><a href="${esc(enc(src))}" target="_blank" rel="noopener"><img src="${esc(enc(src))}" alt="${esc(n+' — '+label(e.date))}" width="1536" height="2048" ${i?'loading="lazy"':''}></a><figcaption><b>${esc(n)}</b><span>${esc(tg)}</span></figcaption></figure>`).join('');
+  tabs.innerHTML=pg.map(([,n],i)=>`<button class="tab" type="button" aria-controls="page-${i+1}" aria-pressed="${i===0}">${esc(n)}</button>`).join('');
+  pages.scrollLeft=0; mark(0);
+  const pdf=$('#pdf'); pdf.hidden=!e.pdf; if(e.pdf) pdf.href=enc(e.pdf);
+  const url=link(e);
+  $('#wa').href='https://wa.me/?text='+encodeURIComponent('જય ગરવી ગુજરાત — '+label(e.date)+'\n'+url);
+  $('#fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+  $('#copy').textContent='લિંક કૉપી કરો';
+  $('#sumsec').hidden=!e.caption; $('#sum').textContent=e.caption||'';
+  document.querySelectorAll('.ed').forEach(a=>a.setAttribute('aria-current',a.dataset.d===e.date?'true':'false'));
+}
+
+function archive(){
+  const groups=[];
+  for(const e of eds){const t=dt(e.date), k=`${MON[t.getMonth()]} ${gd(t.getFullYear())}`; let g=groups.find(x=>x.k===k); if(!g){g={k,items:[]};groups.push(g)} g.items.push(e)}
+  $('#arch').innerHTML=groups.map(g=>`<h3>${esc(g.k)}</h3><div class="eds">${g.items.map(e=>{const t=dt(e.date),[tg,col]=topic(e);return `<a class="ed" href="#${esc(e.date)}" data-d="${esc(e.date)}" style="--c:${esc(col)}"><b>${gd(t.getDate())}</b><span>${esc(WD[t.getDay()])}</span><span>${esc(tg)}</span></a>`}).join('')}</div>`).join('');
+}
+
+function mark(i){
+  activePage=i;
+  pages.querySelectorAll('.pg').forEach((page,index)=>page.classList.toggle('is-active',index===i));
+  tabs.querySelectorAll('.tab').forEach((tab,index)=>tab.setAttribute('aria-pressed',String(index===i)));
+  $('#page-count').textContent=`પાનું ${gd(i+1)} / ${gd(pages.children.length)}`;
+  $('#prev-page').disabled=i===0;
+  $('#next-page').disabled=i===pages.children.length-1;
+}
+function go(i,direction){
+  const max=pages.children.length-1;
+  if(max<0)return;
+  const next=Math.max(0,Math.min(i,max));
+  const target=pages.children[next];
+  if(!target)return;
+  if(matchMedia('(max-width:760px)').matches){
+    pages.scrollTo({left:target.offsetLeft-pages.offsetLeft,behavior:'smooth'});
+  }else{
+    target.scrollIntoView({behavior:'smooth',block:'center',inline:'start'});
+  }
+  target.classList.remove('next','prev');
+  void target.offsetWidth;
+  target.classList.add(direction||(next>activePage?'next':'prev'));
+  mark(next);
+}
+tabs.addEventListener('click',ev=>{const tab=ev.target.closest('.tab');if(tab)go([...tabs.children].indexOf(tab))});
+$('#prev-page').addEventListener('click',()=>go(activePage-1,'prev'));
+$('#next-page').addEventListener('click',()=>go(activePage+1,'next'));
+let touchStartX=0,touchStartY=0;
+pages.addEventListener('touchstart',ev=>{
+  const touch=ev.changedTouches[0];
+  touchStartX=touch.clientX;touchStartY=touch.clientY;
+},{passive:true});
+pages.addEventListener('touchend',ev=>{
+  const touch=ev.changedTouches[0];
+  const dx=touch.clientX-touchStartX,dy=touch.clientY-touchStartY;
+  if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))go(activePage+(dx<0?1:-1),dx<0?'next':'prev');
+},{passive:true});
+pages.addEventListener('scroll',()=>{
+  if(matchMedia('(max-width:760px)').matches&&pages.children.length){
+    let closest=0, distance=Infinity;
+    [...pages.children].forEach((page,i)=>{
+      const d=Math.abs(page.offsetLeft-pages.offsetLeft-pages.scrollLeft);
+      if(d<distance){distance=d;closest=i}
+    });
+    mark(closest);
+  }
+},{passive:true});
+pages.addEventListener('keydown',ev=>{
+  if(ev.key==='ArrowRight'){ev.preventDefault();go(activePage+1,'next')}
+  if(ev.key==='ArrowLeft'){ev.preventDefault();go(activePage-1,'prev')}
+});
+$('#copy').addEventListener('click',ev=>{
+  if(!cur) return;
+  const b=ev.currentTarget, url=link(cur);
+  navigator.clipboard.writeText(url).then(()=>{b.textContent='લિંક કૉપી થઈ'}).catch(()=>{b.textContent=url});
+});
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(!h||h==='ank'||eds.some(e=>e.date===h)){show();$('#ank').scrollIntoView()}});
+
+fetch('editions.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(list=>{
+  eds=(Array.isArray(list)?list:[]).filter(e=>e&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)).sort((a,b)=>a.date<b.date?1:-1);
+  if(!eds.length){$('#title').textContent='હજી કોઈ અંક ઉપલબ્ધ નથી';pages.innerHTML='<p class="empty">પહેલો અંક અપલોડ થતાં જ અહીં દેખાશે.</p>';return}
+  archive(); show();
+});
+}
+</script>
+<script data-goatcounter="https://jaygarvigujarat.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>(function(){var b=document.getElementById('install'),h=document.getElementById('ihelp'),ev=null;if(!b||!h)return;if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){b.hidden=true;return}addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e});addEventListener('appinstalled',function(){b.hidden=true;h.hidden=true});b.addEventListener('click',function(){if(ev){ev.prompt();ev.userChoice.then(function(){ev=null})}else{h.hidden=!h.hidden;if(!h.hidden)h.scrollIntoView({block:'nearest'})}});function app(){if(location.hash==='#app'){h.hidden=false;b.scrollIntoView({block:'center'})}}addEventListener('hashchange',app);app()})();</script></body>
+</html>
