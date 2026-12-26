@@ -73,7 +73,7 @@ nav a:hover,nav a[aria-current=true]{border-color:#fff;background:#a51620}
 @media(max-width:620px){.epg{grid-template-columns:minmax(0,1fr)}}
 .ra{padding-block:32px}.ra>p{margin:-6px 0 16px;color:var(--mut)}
 .z{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 28px}
-.z div{border-top:1px solid var(--line);padding:12px 0}.z h3{font-size:20px}.z h3 span{font:400 15px 'Hind Vadodara',sans-serif;color:var(--mut)}.z p{margin:2px 0 0}
+.z div{border-top:1px solid var(--line);padding:12px 0}.z div{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:14px;align-content:start}.z img{grid-row:1/3;border:2px solid #111;border-radius:9px;height:auto}.z h3{font-size:20px}.z h3 span{font:400 15px 'Hind Vadodara',sans-serif;color:var(--mut)}.z p{margin:2px 0 0}
 </style>
 <section class="ep" id="epaper"><div class="w"><h2>રોજનું ઈ-પેપર</h2><p>રોજ સવારે સાત પાનાંનો નવો અંક.</p><div class="epg" id="epg"></div></div></section>
 <section class="ra w" id="rashi" hidden><h2>આજનું રાશિફળ</h2><p id="pan"></p><div class="z" id="z"></div><p class="meta">રાશિફળ પરંપરા આધારિત છે અને મનોરંજન માટે છે.</p></section>
@@ -112,7 +112,7 @@ function render(d){
   $('now').innerHTML=S.filter(s=>s!==L&&!s.opinion).slice(0,8).map(s=>`<li><a href="#s-${esc(s.id)}"><time>${C[s.cat]?.[0]||''}</time>${esc(s.title)}</a></li>`).join('');
   $('rates').innerHTML=d.rates.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div>`).join('')+'<p>આ માહિતી માત્ર જાણકારી માટે છે, રોકાણ સલાહ નથી.</p>';
   $('cats').innerHTML=Object.entries(C).map(([k,c])=>{const a=S.filter(s=>s.cat===k&&s!==L),n=a.length>7?8:a.length>3?4:a.length;return n?`<section class="cat" id="${k}" style="--c:${c[1]}"><h2>${c[0]}</h2><div class="g">${a.slice(0,n).map(card).join('')}</div>${a.length>n?`<button class="more" data-k="${k}" data-n="${n}">${c[0]}ના વધુ સમાચાર</button>`:''}</section>`:''}).join('');
-  if(d.rashi_date===today){$('rashi').hidden=false;$('pan').textContent=d.panchang;$('z').innerHTML=d.rashi.map(r=>`<div><h3>${esc(r[0])} <span>(${esc(r[1])})</span></h3><p>${esc(r[2])}</p></div>`).join('')}
+  if(d.rashi_date===today){$('rashi').hidden=false;$('pan').textContent=d.panchang;$('z').innerHTML=d.rashi.map((r,i)=>`<div><img src="rashi/${i+1}.svg" width="60" height="72" alt=""><h3>${esc(r[0])} <span>(${esc(r[1])})</span></h3><p>${esc(r[2])}</p></div>`).join('')}
 }
 $('cats').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const k=b.dataset.k,L=document.querySelector('.lead').hash.slice(3);b.previousElementSibling.insertAdjacentHTML('beforeend',S.filter(s=>s.cat===k&&s.id!==L).slice(+b.dataset.n).map(card).join(''));b.remove()});
 function editions(){
