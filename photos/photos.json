@@ -176,5 +176,81 @@
   "cap": "ફાઇલ તસવીર: બૈરૂત શહેર",
   "img": "beirut",
   "tags": "beirut lebanon war city"
+ },
+ "pslv": {
+  "file": "PSLV-C40- Lift off from First Launch Pad of SDSC SHAR Sriharikota 004.jpg",
+  "by": "Indian Space Research Organisation",
+  "lic": "GODL-India",
+  "cap": "ફાઇલ તસવીર: શ્રીહરિકોટાથી ઊડતું ઇસરોનું PSLV-C40 રૉકેટ, ૨૦૧૮",
+  "img": "pslv",
+  "pos": "50% 78%",
+  "tags": "isro rocket space launch satellite government"
+ },
+ "skyroot": {
+  "file": "Vikram-S rocket's Mission Prarambh (cropped wide).png",
+  "by": "ISRO",
+  "lic": "GODL-India",
+  "cap": "ફાઇલ તસવીર: સ્કાયરૂટનું વિક્રમ-એસ રૉકેટ, નવેમ્બર ૨૦૨૨",
+  "img": "skyroot",
+  "tags": "skyroot private rocket space startup"
+ },
+ "sea": {
+  "file": "Arabian sea waves.jpg",
+  "by": "Galib Tufan",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: અરબી સમુદ્રનાં મોજાં",
+  "img": "sea",
+  "tags": "sea ocean navy arabian"
+ },
+ "lab": {
+  "file": "Laboratory Optical Microscope.jpg",
+  "by": "Aliva Sahoo",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: પ્રયોગશાળાનું માઇક્રોસ્કોપ",
+  "img": "lab",
+  "pos": "50% 65%",
+  "tags": "laboratory science research microscope biology"
+ },
+ "parishad": {
+  "file": "Gujarati sahitya parishad.jpg",
+  "by": "Gazal world",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: અમદાવાદમાં ગુજરાતી સાહિત્ય પરિષદનું ભવન",
+  "img": "parishad",
+  "tags": "literature gujarati sahitya parishad ahmedabad"
+ },
+ "books": {
+  "file": "Granthagaar at Gujarati Sahitya Parishad Ahmedabad.jpg",
+  "by": "Gazal world",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: ગુજરાતી સાહિત્ય પરિષદનું ગ્રંથાગાર",
+  "img": "books",
+  "pos": "50% 55%",
+  "tags": "books bookshop literature novel author"
+ },
+ "saraswatichandra": {
+  "file": "Sarasvatichandra volumes in library.jpg",
+  "by": "Gazal world",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: ગ્રંથાલયમાં ‘સરસ્વતીચંદ્ર’ના ભાગ",
+  "img": "saraswatichandra",
+  "tags": "novel saraswatichandra books"
+ },
+ "stage": {
+  "file": "Opera Garnier Stage (134279797).jpeg",
+  "by": "Joe Desousa",
+  "lic": "CC BY 3.0",
+  "cap": "ફાઇલ તસવીર: પૅરિસના ઑપેરા હાઉસનો રંગમંચ",
+  "img": "stage",
+  "tags": "theatre stage play natak drama concert"
+ },
+ "screen": {
+  "file": "RZ Metro Movie Theater interior 2023-03 (2).jpg",
+  "by": "Razgrad",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: સિનેમાઘરનો પડદો અને ખુરશીઓ",
+  "img": "screen",
+  "pos": "50% 30%",
+  "tags": "cinema film gujarati movie theatre screen"
  }
 }
