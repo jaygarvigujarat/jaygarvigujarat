@@ -1,0 +1,180 @@
+{
+ "cyclone": {
+  "file": "Tropical Cyclone Jasper (MODIS).jpg",
+  "by": "NASA MODIS",
+  "lic": "Public domain",
+  "cap": "ફાઇલ તસવીર: ૨૦૨૩નું ચક્રવાત જૅસ્પર, ઉપગ્રહમાંથી",
+  "img": "cyclone",
+  "tags": "cyclone storm weather"
+ },
+ "chandigarh": {
+  "file": "Assembly Building Chandigarh.jpg",
+  "by": "Shanmugamp7",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: ચંડીગઢનું વિધાનસભા ભવન",
+  "img": "chandigarh",
+  "tags": "chandigarh politics assembly"
+ },
+ "gaza": {
+  "file": "Gaza Burns - Flickr - Al Jazeera English.jpg",
+  "by": "Al Jazeera English",
+  "lic": "CC BY-SA 2.0",
+  "cap": "ફાઇલ તસવીર: ગાઝા, અગાઉના સંઘર્ષ વખતે",
+  "img": "gaza",
+  "tags": "gaza war"
+ },
+ "port": {
+  "file": "Vallarpadam Container Terminal.JPG",
+  "by": "Bharat S Raj",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: ભારતનું એક કન્ટેનર બંદર (વલ્લારપાદમ, કેરળ)",
+  "img": "port",
+  "tags": "port trade export customs"
+ },
+ "gandhinagar": {
+  "file": "Mahatma Mandir-Gandhinagar.jpg",
+  "by": "92saeedshaikh",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: ગાંધીનગરનું મહાત્મા મંદિર",
+  "img": "gandhinagar",
+  "tags": "gandhinagar gujarat government"
+ },
+ "kutch": {
+  "file": "Rann utsav 01.jpg",
+  "by": "Mekshaa",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: કચ્છનું રણ",
+  "img": "kutch",
+  "pos": "bottom",
+  "tags": "kutch rann winter"
+ },
+ "sydney": {
+  "file": "2012 Sydney-Hobart Start.jpg",
+  "by": "Albinfo",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: ૨૦૧૨ની સિડની–હોબાર્ટ રેસનો પ્રારંભ",
+  "img": "sydney",
+  "tags": "sydney australia yacht sea"
+ },
+ "pune-stadium": {
+  "file": "Pune Cricket Stadium.jpg",
+  "by": "Nehatiwari405",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: પુણેનું ક્રિકેટ સ્ટેડિયમ",
+  "img": "pune-stadium",
+  "tags": "cricket stadium"
+ },
+ "cinema": {
+  "file": "Auditorium at Maxim in May 2024.jpg",
+  "by": "JIP",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: એક સિનેમાગૃહ",
+  "img": "cinema",
+  "tags": "cinema film bollywood"
+ },
+ "village": {
+  "file": "Group of huts in a tribal village.jpg",
+  "by": "Saiphani02",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: ભારતનું એક આદિવાસી ગામ",
+  "img": "village",
+  "tags": "village tribal rural india"
+ },
+ "ahmedabad": {
+  "file": "Sabarmati riverfront and Atal Pedestrian Bridge 11.jpg",
+  "by": "Pravega",
+  "lic": "CC0",
+  "cap": "ફાઇલ તસવીર: અમદાવાદનો સાબરમતી રિવરફ્રન્ટ અને અટલ બ્રિજ",
+  "img": "ahmedabad",
+  "tags": "ahmedabad gujarat bridge river"
+ },
+ "gujarat-college": {
+  "file": "Gujarat College1 Ahmedabad.JPG",
+  "by": "Mahargh Shah",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: ગુજરાત કૉલેજ, અમદાવાદ",
+  "img": "gujarat-college",
+  "tags": "education college ahmedabad"
+ },
+ "somnath": {
+  "file": "Somnath Temple Gujarat.jpg",
+  "by": "Aditya Mahar",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: સોમનાથ મંદિર",
+  "img": "somnath",
+  "tags": "temple somnath religion saurashtra"
+ },
+ "train": {
+  "file": "Vande Bharat Express train.jpg",
+  "by": "Ravi Dwivedi",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: વંદે ભારત ટ્રેન",
+  "img": "train",
+  "tags": "railway train station"
+ },
+ "farm": {
+  "file": "Panorama of farm in Gujarat.jpg",
+  "by": "Pjchaudhary",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: ગુજરાતનું એક ખેતર",
+  "img": "farm",
+  "tags": "farm agriculture rain gujarat"
+ },
+ "shopping": {
+  "file": "Business professional engages in online shopping from home workspace while using credit card.jpg",
+  "by": "Shixart1985",
+  "lic": "CC BY 2.0",
+  "cap": "ફાઇલ તસવીર: ઑનલાઇન ખરીદી",
+  "img": "shopping",
+  "tags": "online shopping bank scam money"
+ },
+ "ev": {
+  "file": "Moscow, Bersenevskaya Embankment, BYD EV at charger, Nov 2025 03.jpg",
+  "by": "Retired electrician",
+  "lic": "CC0",
+  "cap": "ફાઇલ તસવીર: ચાર્જ થતી BYD કાર, મૉસ્કો",
+  "img": "ev",
+  "tags": "electric car vehicle energy"
+ },
+ "seal": {
+  "file": "Caspian seal 03.jpg",
+  "by": "Aboutaleb Nadri",
+  "lic": "CC BY 4.0",
+  "cap": "ફાઇલ તસવીર: કૅસ્પિયન સીલ",
+  "img": "seal",
+  "tags": "animal wildlife science"
+ },
+ "iisc": {
+  "file": "Main Building, Indian Institute of Science, Bangalore, Karnataka, India (2017).jpg",
+  "by": "Sayantan Mondal",
+  "lic": "CC BY-SA 4.0",
+  "cap": "ફાઇલ તસવીર: IIScનું મુખ્ય ભવન, બેંગલુરુ",
+  "img": "iisc",
+  "tags": "science research university bengaluru"
+ },
+ "ahmedabad-stadium": {
+  "file": "Narendra modi stadium 2023 Final between India and Australia.jpg",
+  "by": "Ishi6181",
+  "lic": "CC0",
+  "cap": "ફાઇલ તસવીર: નરેન્દ્ર મોદી સ્ટેડિયમ, અમદાવાદ, ૨૦૨૩",
+  "img": "ahmedabad-stadium",
+  "pos": "bottom",
+  "tags": "cricket stadium ahmedabad"
+ },
+ "manuscript": {
+  "file": "Rigveda MS2097.jpg",
+  "by": "અજ્ઞાત",
+  "lic": "Public domain",
+  "cap": "ફાઇલ તસવીર: ઋગ્વેદની હસ્તપ્રત",
+  "img": "manuscript",
+  "tags": "book literature sanskrit religion"
+ },
+ "beirut": {
+  "file": "Beirut skyline, Beirut, Lebanon.jpg",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "cap": "ફાઇલ તસવીર: બૈરૂત શહેર",
+  "img": "beirut",
+  "tags": "beirut lebanon war city"
+ }
+}

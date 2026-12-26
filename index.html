@@ -100,15 +100,15 @@ const now=new Date(Date.now()+36e6),today=now.toISOString().slice(0,10); // Bris
 const day=t=>{const[y,m,d]=t.slice(0,10).split('-').map(Number);return gd(`${d} ${M[m-1]} ${y}`)},wd=t=>W[new Date(t.slice(0,10)+'T00:00Z').getUTCDay()];
 const safe=u=>/^https:\/\//.test(u)?u:'#',file=f=>encodeURIComponent(String(f).replace(/ /g,'_'));
 const draw=s=>`pics/${encodeURIComponent(s.pic||'news')}.svg`;
-const img=(s,w,lazy)=>`<img src="${s.photo?`https://commons.wikimedia.org/wiki/Special:FilePath/${file(s.photo.file)}?width=${w}`:draw(s)}" data-f="${draw(s)}" alt="${esc(s.photo?.cap)}" ${lazy?'loading="lazy"':''}>`;
+const img=(s,big,lazy)=>`<img src="${s.photo?.img?`photos/${encodeURIComponent(s.photo.img)}.jpg`:draw(s)}" data-f="${draw(s)}" alt="${esc(s.photo?.cap)}" ${s.photo?.pos?`style="object-position:${esc(s.photo.pos)}"`:''} ${lazy?'loading="lazy"':''}>`;
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&t.dataset.f){t.src=t.dataset.f;delete t.dataset.f}},true);
-const card=s=>`<a class="card" href="#s-${esc(s.id)}">${img(s,500,1)}<h3>${esc(s.title)}</h3><time>${day(s.time)}</time></a>`;
+const card=s=>`<a class="card" href="#s-${esc(s.id)}">${img(s,0,1)}<h3>${esc(s.title)}</h3><time>${day(s.time)}</time></a>`;
 let S=[],ED=[];
 $('today').textContent=wd(today)+', '+day(today);
 $('nav').innerHTML='<a href="#home">મુખ્ય</a>'+Object.entries(C).map(([k,c])=>`<a href="#${k}">${c[0]}</a>`).join('')+'<a href="epaper.html">ઈ-પેપર</a><a href="#rashi">રાશિફળ</a>';
 function render(d){
   S=d.stories;const L=S.find(s=>s.id===d.lead)||S[0];
-  $('lead').innerHTML=`<a class="lead" href="#s-${esc(L.id)}">${img(L,960)}<h1>${esc(L.title)}</h1><p>${esc(L.body[0])}</p><time>${day(L.time)}</time></a>`;
+  $('lead').innerHTML=`<a class="lead" href="#s-${esc(L.id)}">${img(L,1)}<h1>${esc(L.title)}</h1><p>${esc(L.body[0])}</p><time>${day(L.time)}</time></a>`;
   $('now').innerHTML=S.filter(s=>s!==L&&!s.opinion).slice(0,8).map(s=>`<li><a href="#s-${esc(s.id)}"><time>${C[s.cat]?.[0]||''}</time>${esc(s.title)}</a></li>`).join('');
   $('rates').innerHTML=d.rates.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div>`).join('')+'<p>આ માહિતી માત્ર જાણકારી માટે છે, રોકાણ સલાહ નથી.</p>';
   $('cats').innerHTML=Object.entries(C).map(([k,c])=>{const a=S.filter(s=>s.cat===k&&s!==L),n=a.length>7?8:a.length>3?4:a.length;return n?`<section class="cat" id="${k}" style="--c:${c[1]}"><h2>${c[0]}</h2><div class="g">${a.slice(0,n).map(card).join('')}</div>${a.length>n?`<button class="more" data-k="${k}" data-n="${n}">${c[0]}ના વધુ સમાચાર</button>`:''}</section>`:''}).join('');
@@ -128,7 +128,7 @@ function route(first){
   if(s){
     const p=s.photo,url='https://www.jaygarvigujarat.com/#s-'+s.id,src=[...(s.sources||[]).map(x=>`<a href="${esc(safe(x[1]))}" target="_blank" rel="noopener">${esc(x[0])}</a>`)];
     if(s.edition)src.push(`<a href="epaper.html#${esc(s.edition)}">ઈ-પેપર, ${day(s.edition)}</a>`);
-    A.innerHTML=`<figure>${img(s,960)}${p?`<figcaption>${esc(p.cap)}. ફોટો: <a href="https://commons.wikimedia.org/wiki/File:${file(p.file)}" target="_blank" rel="noopener">${esc(p.by)}</a>, ${esc(p.lic)}, Wikimedia Commons</figcaption>`:''}</figure><h1>${esc(s.title)}</h1>${s.opinion?'<p class="op">આ તંત્રીની ભાજપ-સમર્થક અભિપ્રાય કૉલમ છે, સમાચાર નથી.</p>':''}<time>${C[s.cat]?.[0]||''} · ${day(s.time)}</time>${s.body.map(b=>`<p>${esc(b)}</p>`).join('')}<div class="src"><p>સ્રોત: ${src.join(', ')}</p><a class="btn" href="#${esc(s.cat)}">← ${C[s.cat]?.[0]||''}</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(s.title+'\n'+url)}">WhatsApp પર શૅર</a><a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}">Facebook પર શૅર</a></div>`;
+    A.innerHTML=`<figure>${img(s,1)}${p?`<figcaption>${esc(p.cap)}. ફોટો: <a href="https://commons.wikimedia.org/wiki/File:${file(p.file)}" target="_blank" rel="noopener">${esc(p.by)}</a>, ${esc(p.lic)}, Wikimedia Commons</figcaption>`:''}</figure><h1>${esc(s.title)}</h1>${s.opinion?'<p class="op">આ તંત્રીની ભાજપ-સમર્થક અભિપ્રાય કૉલમ છે, સમાચાર નથી.</p>':''}<time>${C[s.cat]?.[0]||''} · ${day(s.time)}</time>${s.body.map(b=>`<p>${esc(b)}</p>`).join('')}<div class="src"><p>સ્રોત: ${src.join(', ')}</p><a class="btn" href="#${esc(s.cat)}">← ${C[s.cat]?.[0]||''}</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(s.title+'\n'+url)}">WhatsApp પર શૅર</a><a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}">Facebook પર શૅર</a></div>`;
     scrollTo(0,0);return}
   const t=h&&h!=='home'&&$(h);if(t)t.scrollIntoView();else if(!first)scrollTo(0,0);
 }

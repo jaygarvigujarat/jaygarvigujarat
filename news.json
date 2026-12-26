@@ -130,7 +130,8 @@
     "file": "Tropical Cyclone Jasper (MODIS).jpg",
     "by": "NASA MODIS",
     "lic": "Public domain",
-    "cap": "ફાઇલ તસવીર: ૨૦૨૩નું ચક્રવાત જૅસ્પર, ઉપગ્રહમાંથી"
+    "cap": "ફાઇલ તસવીર: ૨૦૨૩નું ચક્રવાત જૅસ્પર, ઉપગ્રહમાંથી",
+    "img": "cyclone"
    }
   },
   {
@@ -161,7 +162,8 @@
     "file": "Assembly Building Chandigarh.jpg",
     "by": "Shanmugamp7",
     "lic": "CC BY-SA 3.0",
-    "cap": "ફાઇલ તસવીર: ચંડીગઢનું વિધાનસભા ભવન"
+    "cap": "ફાઇલ તસવીર: ચંડીગઢનું વિધાનસભા ભવન",
+    "img": "chandigarh"
    }
   },
   {
@@ -188,7 +190,8 @@
     "file": "Gaza Burns - Flickr - Al Jazeera English.jpg",
     "by": "Al Jazeera English",
     "lic": "CC BY-SA 2.0",
-    "cap": "ફાઇલ તસવીર: ગાઝા, અગાઉના સંઘર્ષ વખતે"
+    "cap": "ફાઇલ તસવીર: ગાઝા, અગાઉના સંઘર્ષ વખતે",
+    "img": "gaza"
    }
   },
   {
@@ -215,7 +218,8 @@
     "file": "Vallarpadam Container Terminal.JPG",
     "by": "Bharat S Raj",
     "lic": "CC BY-SA 3.0",
-    "cap": "ફાઇલ તસવીર: ભારતનું એક કન્ટેનર બંદર (વલ્લારપાદમ, કેરળ)"
+    "cap": "ફાઇલ તસવીર: ભારતનું એક કન્ટેનર બંદર (વલ્લારપાદમ, કેરળ)",
+    "img": "port"
    }
   },
   {
@@ -242,7 +246,8 @@
     "file": "Mahatma Mandir-Gandhinagar.jpg",
     "by": "92saeedshaikh",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: ગાંધીનગરનું મહાત્મા મંદિર"
+    "cap": "ફાઇલ તસવીર: ગાંધીનગરનું મહાત્મા મંદિર",
+    "img": "gandhinagar"
    }
   },
   {
@@ -265,7 +270,9 @@
     "file": "Rann utsav 01.jpg",
     "by": "Mekshaa",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: કચ્છનું રણ"
+    "cap": "ફાઇલ તસવીર: કચ્છનું રણ",
+    "img": "kutch",
+    "pos": "bottom"
    }
   },
   {
@@ -288,7 +295,8 @@
     "file": "2012 Sydney-Hobart Start.jpg",
     "by": "Albinfo",
     "lic": "CC BY-SA 3.0",
-    "cap": "ફાઇલ તસવીર: ૨૦૧૨ની સિડની–હોબાર્ટ રેસનો પ્રારંભ"
+    "cap": "ફાઇલ તસવીર: ૨૦૧૨ની સિડની–હોબાર્ટ રેસનો પ્રારંભ",
+    "img": "sydney"
    }
   },
   {
@@ -315,7 +323,8 @@
     "file": "Pune Cricket Stadium.jpg",
     "by": "Nehatiwari405",
     "lic": "CC BY-SA 3.0",
-    "cap": "ફાઇલ તસવીર: પુણેનું ક્રિકેટ સ્ટેડિયમ"
+    "cap": "ફાઇલ તસવીર: પુણેનું ક્રિકેટ સ્ટેડિયમ",
+    "img": "pune-stadium"
    }
   },
   {
@@ -338,7 +347,8 @@
     "file": "Auditorium at Maxim in May 2024.jpg",
     "by": "JIP",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: એક સિનેમાગૃહ"
+    "cap": "ફાઇલ તસવીર: એક સિનેમાગૃહ",
+    "img": "cinema"
    }
   },
   {
@@ -365,7 +375,8 @@
     "file": "Group of huts in a tribal village.jpg",
     "by": "Saiphani02",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: ભારતનું એક આદિવાસી ગામ"
+    "cap": "ફાઇલ તસવીર: ભારતનું એક આદિવાસી ગામ",
+    "img": "village"
    }
   },
   {
@@ -382,7 +393,8 @@
     "file": "Sabarmati riverfront and Atal Pedestrian Bridge 11.jpg",
     "by": "Pravega",
     "lic": "CC0",
-    "cap": "ફાઇલ તસવીર: અમદાવાદનો સાબરમતી રિવરફ્રન્ટ અને અટલ બ્રિજ"
+    "cap": "ફાઇલ તસવીર: અમદાવાદનો સાબરમતી રિવરફ્રન્ટ અને અટલ બ્રિજ",
+    "img": "ahmedabad"
    },
    "edition": "2026-12-27"
   },
@@ -400,7 +412,8 @@
     "file": "Gujarat College1 Ahmedabad.JPG",
     "by": "Mahargh Shah",
     "lic": "CC BY-SA 3.0",
-    "cap": "ફાઇલ તસવીર: ગુજરાત કૉલેજ, અમદાવાદ"
+    "cap": "ફાઇલ તસવીર: ગુજરાત કૉલેજ, અમદાવાદ",
+    "img": "gujarat-college"
    },
    "edition": "2026-12-27"
   },
@@ -418,7 +431,8 @@
     "file": "Somnath Temple Gujarat.jpg",
     "by": "Aditya Mahar",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: સોમનાથ મંદિર"
+    "cap": "ફાઇલ તસવીર: સોમનાથ મંદિર",
+    "img": "somnath"
    },
    "edition": "2026-12-27"
   },
@@ -436,7 +450,8 @@
     "file": "Vande Bharat Express train.jpg",
     "by": "Ravi Dwivedi",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: વંદે ભારત ટ્રેન"
+    "cap": "ફાઇલ તસવીર: વંદે ભારત ટ્રેન",
+    "img": "train"
    },
    "edition": "2026-12-27"
   },
@@ -454,7 +469,8 @@
     "file": "Panorama of farm in Gujarat.jpg",
     "by": "Pjchaudhary",
     "lic": "CC BY-SA 3.0",
-    "cap": "ફાઇલ તસવીર: ગુજરાતનું એક ખેતર"
+    "cap": "ફાઇલ તસવીર: ગુજરાતનું એક ખેતર",
+    "img": "farm"
    },
    "edition": "2026-12-27"
   },
@@ -472,7 +488,8 @@
     "file": "Business professional engages in online shopping from home workspace while using credit card.jpg",
     "by": "Shixart1985",
     "lic": "CC BY 2.0",
-    "cap": "ફાઇલ તસવીર: ઑનલાઇન ખરીદી"
+    "cap": "ફાઇલ તસવીર: ઑનલાઇન ખરીદી",
+    "img": "shopping"
    },
    "edition": "2026-12-27"
   },
@@ -490,7 +507,8 @@
     "file": "Moscow, Bersenevskaya Embankment, BYD EV at charger, Nov 2025 03.jpg",
     "by": "Retired electrician",
     "lic": "CC0",
-    "cap": "ફાઇલ તસવીર: ચાર્જ થતી BYD કાર, મૉસ્કો"
+    "cap": "ફાઇલ તસવીર: ચાર્જ થતી BYD કાર, મૉસ્કો",
+    "img": "ev"
    },
    "edition": "2026-12-27"
   },
@@ -508,7 +526,8 @@
     "file": "Caspian seal 03.jpg",
     "by": "Aboutaleb Nadri",
     "lic": "CC BY 4.0",
-    "cap": "ફાઇલ તસવીર: કૅસ્પિયન સીલ"
+    "cap": "ફાઇલ તસવીર: કૅસ્પિયન સીલ",
+    "img": "seal"
    },
    "edition": "2026-12-27"
   },
@@ -526,7 +545,8 @@
     "file": "Main Building, Indian Institute of Science, Bangalore, Karnataka, India (2017).jpg",
     "by": "Sayantan Mondal",
     "lic": "CC BY-SA 4.0",
-    "cap": "ફાઇલ તસવીર: IIScનું મુખ્ય ભવન, બેંગલુરુ"
+    "cap": "ફાઇલ તસવીર: IIScનું મુખ્ય ભવન, બેંગલુરુ",
+    "img": "iisc"
    },
    "edition": "2026-12-27"
   },
@@ -544,7 +564,9 @@
     "file": "Narendra modi stadium 2023 Final between India and Australia.jpg",
     "by": "Ishi6181",
     "lic": "CC0",
-    "cap": "ફાઇલ તસવીર: નરેન્દ્ર મોદી સ્ટેડિયમ, અમદાવાદ, ૨૦૨૩"
+    "cap": "ફાઇલ તસવીર: નરેન્દ્ર મોદી સ્ટેડિયમ, અમદાવાદ, ૨૦૨૩",
+    "img": "ahmedabad-stadium",
+    "pos": "bottom"
    },
    "edition": "2026-12-27"
   },
@@ -562,7 +584,8 @@
     "file": "Rigveda MS2097.jpg",
     "by": "અજ્ઞાત",
     "lic": "Public domain",
-    "cap": "ફાઇલ તસવીર: ઋગ્વેદની હસ્તપ્રત"
+    "cap": "ફાઇલ તસવીર: ઋગ્વેદની હસ્તપ્રત",
+    "img": "manuscript"
    },
    "edition": "2026-12-27"
   },
@@ -586,7 +609,8 @@
     "file": "Beirut skyline, Beirut, Lebanon.jpg",
     "by": "Vyacheslav Argenberg",
     "lic": "CC BY 4.0",
-    "cap": "ફાઇલ તસવીર: બૈરૂત શહેર"
+    "cap": "ફાઇલ તસવીર: બૈરૂત શહેર",
+    "img": "beirut"
    }
   }
  ]
