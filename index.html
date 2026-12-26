@@ -9,7 +9,7 @@
 <meta property="og:image" content="https://www.jaygarvigujarat.com/jgg_logo.png">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#c8202a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ગરવી ગુજરાત">
-<script>{const h=decodeURIComponent(location.hash.slice(1));if(/^\d{4}-\d\d-\d\d$/.test(h)||h==='app'||h==='juna'||h==='vishe')location.replace('epaper.html#'+h)}</script>
+<script>{const h=decodeURIComponent(location.hash.slice(1));if(/^\d{4}-\d\d-\d\d$/.test(h)||h==='juna'||h==='vishe')location.replace('epaper.html#'+h)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@600;800&family=Hind+Vadodara:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -29,6 +29,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #f39a1f;outline-offset:2p
 header{background:#fff;color:#1b1a17}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding-block:10px}
 header img{height:clamp(62px,9vw,96px);width:auto}
+.get{min-height:48px;padding:0 20px;border:0;border-radius:8px;background:#f7b513;color:#1b1a17;font:600 18px 'Hind Vadodara',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:10px}.get svg{width:22px;height:22px}
+.how{background:#f7b513;color:#1b1a17;padding-block:16px}.how .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px 32px}.how b{display:block}.how p{margin:0}.how button{justify-self:start;min-height:44px;padding:0 18px;border:0;background:#1b1a17;color:#fff;font:600 16px 'Hind Vadodara',sans-serif;cursor:pointer}
+@media(max-width:560px){.get{width:100%;justify-content:center}}
 .up{font-size:15px;line-height:1.5}.up b{display:block;font-size:17px}
 nav{background:var(--red);color:#fff;position:sticky;top:0;z-index:5}
 nav .w{display:flex;overflow-x:auto;scrollbar-width:none;gap:4px}
@@ -36,7 +39,13 @@ nav a{flex:none;min-height:48px;display:flex;align-items:center;padding:0 14px;f
 nav a:hover,nav a[aria-current=true]{border-color:#fff;background:#a51620}
 </style>
 <header><div class="w"><a href="#home"><img src="jgg_logo.png" width="1200" height="402" alt="જય ગરવી ગુજરાત, પરદેશમાં પણ દેશની વાત"></a>
+<button class="get" id="get" type="button" aria-expanded="false" aria-controls="how"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>ઍપ ડાઉનલોડ કરો</button>
 <div class="up"><b id="today"></b>તંત્રી: યજુવેન્દ્રસિંહ પરમાર<br>સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</div></div></header>
+<section class="how" id="how" aria-label="ઍપ કેવી રીતે ઉમેરવી" hidden><div class="w">
+<p><b>Android (Chrome)</b>ઉપર જમણે ⋮ દબાવો, પછી “Add to home screen” અથવા “Install app” પસંદ કરો.</p>
+<p><b>iPhone (Safari)</b>Share બટન દબાવો, પછી “Add to Home Screen” અને “Add” પસંદ કરો.</p>
+<p><b>WhatsApp કે Facebookમાં ખૂલ્યું હોય તો</b>પહેલાં લિંક Chromeમાં ખોલો; iPhoneમાં Safariમાં ખોલો.</p>
+<button type="button" id="shut">બંધ કરો</button></div></section>
 <nav aria-label="વિભાગો"><div class="w" id="nav"></div></nav>
 
 <main id="home-view">
@@ -90,7 +99,7 @@ nav a:hover,nav a[aria-current=true]{border-color:#fff;background:#a51620}
 footer{background:#1b1a17;color:#f4f0e9;font-size:15px;padding-block:24px}footer .w{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
 </style>
 <article class="art" id="art-view" hidden></article>
-<footer><div class="w"><span>તંત્રી: યજુવેન્દ્રસિંહ પરમાર, સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</span><span>સંપર્ક અને સુધારા: jaygarvig@gmail.com</span><a href="epaper.html#vishe">અમારા વિશે</a><a href="epaper.html#app">એપ ઇન્સ્ટૉલ કરો</a><span>તસવીરો ફાઇલ તસવીરો છે; ફોટોગ્રાફરનું નામ દરેક સમાચારમાં.</span></div></footer>
+<footer><div class="w"><span>તંત્રી: યજુવેન્દ્રસિંહ પરમાર, સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</span><span>સંપર્ક અને સુધારા: jaygarvig@gmail.com</span><a href="epaper.html#vishe">અમારા વિશે</a><a href="#app">ઍપ ડાઉનલોડ કરો</a><span>તસવીરો ફાઇલ તસવીરો છે; ફોટોગ્રાફરનું નામ દરેક સમાચારમાં.</span></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),gd=s=>String(s).replace(/\d/g,d=>'૦૧૨૩૪૫૬૭૮૯'[d]);
@@ -121,7 +130,7 @@ function editions(){
 }
 function route(first){
   const h=location.hash.slice(1),s=h.startsWith('s-')&&S.find(x=>x.id===h.slice(2)),A=$('art-view');
-  if(/^\d{4}-\d\d-\d\d$|^(app|juna|vishe)$/.test(h)){location.replace('epaper.html#'+h);return}
+  if(/^\d{4}-\d\d-\d\d$|^(juna|vishe)$/.test(h)){location.replace('epaper.html#'+h);return}
   A.hidden=!s;$('home-view').hidden=!!s;
   document.title=(s?s.title+' | ':'')+'જય ગરવી ગુજરાત'+(s?'':': ગુજરાતી સમાચાર');
   document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+(s?s.cat:h||'home'))));
@@ -135,6 +144,18 @@ function route(first){
 const get=u=>fetch(u,{cache:'no-store'}).then(r=>r.json());
 get('news.json').then(d=>{render(d);route(true);addEventListener('hashchange',()=>route())}).catch(()=>{$('lead').textContent='સમાચાર લોડ થઈ શક્યા નથી. પાનું ફરી ખોલો.'});
 get('editions.json').then(l=>{ED=l.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.date)).sort((a,b)=>a.date<b.date?1:-1);editions()}).catch(()=>$('epaper').remove());
+}
+</script>
+<script>
+{
+const b=document.getElementById('get'),h=document.getElementById('how');let ask=null;
+const show=on=>{h.hidden=!on;b.setAttribute('aria-expanded',String(on))};
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)b.hidden=true;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
+addEventListener('appinstalled',()=>{b.hidden=true;show(false)});
+b.addEventListener('click',()=>{if(ask){ask.prompt();ask=null}else show(h.hidden)});
+document.getElementById('shut').addEventListener('click',()=>show(false));
+const app=()=>{if(location.hash==='#app'){show(true);scrollTo(0,0)}};addEventListener('hashchange',app);app();
 }
 </script>
 <script data-goatcounter="https://jaygarvigujarat.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
