@@ -93,9 +93,14 @@ nav a:hover,nav a[aria-current=true]{border-color:#fff;background:#a51620}
 .art figure{margin:0}.art figcaption{font-size:14px;color:var(--mut);padding-top:6px}.art img{background:var(--soft)}
 .art h1{font-size:clamp(29px,5vw,42px);margin:16px 0 6px}.art p{font-size:19px;line-height:1.7;margin:14px 0}
 .src{border-top:3px solid var(--red);margin-top:24px;padding-top:12px}.src p a{color:var(--redt)}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:0;background:var(--blue);color:#fff;font:600 16px 'Hind Vadodara',sans-serif;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:600 16px 'Hind Vadodara',sans-serif;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-bottom:6px;font-weight:600;text-decoration:none;color:var(--redt)}.back:hover{text-decoration:underline}.back svg{width:20px;height:20px}
+.share{border-top:1px solid var(--line);margin-top:22px;padding-top:16px}.share h2{font-size:20px;margin-bottom:10px}
+.share div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.share a,.share button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:600 16px 'Hind Vadodara',sans-serif;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{background:var(--soft);border-color:var(--c)}.share svg{width:22px;height:22px;flex:none;color:var(--c)}
+@media(max-width:480px){.share div{grid-template-columns:repeat(2,minmax(0,1fr))}.share button{grid-column:1/-1}}
 .art p.op{background:#f7b513;color:#1b1a17;padding:10px 14px;font-size:16px}
-.btn.wa{background:#0b6b3a}
 footer{background:#1b1a17;color:#f4f0e9;font-size:15px;padding-block:24px}footer .w{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
 </style>
 <article class="art" id="art-view" hidden></article>
@@ -137,7 +142,9 @@ function route(first){
   if(s){
     const p=s.photo,url='https://www.jaygarvigujarat.com/#s-'+s.id,src=[...(s.sources||[]).map(x=>`<a href="${esc(safe(x[1]))}" target="_blank" rel="noopener">${esc(x[0])}</a>`)];
     if(s.edition)src.push(`<a href="epaper.html#${esc(s.edition)}">ઈ-પેપર, ${day(s.edition)}</a>`);
-    A.innerHTML=`<figure>${img(s,1)}${p?`<figcaption>${esc(p.cap)}. ફોટો: <a href="https://commons.wikimedia.org/wiki/File:${file(p.file)}" target="_blank" rel="noopener">${esc(p.by)}</a>, ${esc(p.lic)}, Wikimedia Commons</figcaption>`:''}</figure><h1>${esc(s.title)}</h1>${s.opinion?'<p class="op">આ તંત્રીની ભાજપ-સમર્થક અભિપ્રાય કૉલમ છે, સમાચાર નથી.</p>':''}<time>${C[s.cat]?.[0]||''} · ${day(s.time)}</time>${s.body.map(b=>`<p>${esc(b)}</p>`).join('')}<div class="src"><p>સ્રોત: ${src.join(', ')}</p><a class="btn" href="#${esc(s.cat)}">← ${C[s.cat]?.[0]||''}</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(s.title+'\n'+url)}">WhatsApp પર શૅર</a><a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}">Facebook પર શૅર</a></div>`;
+    const ic=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+    A.innerHTML=`<a class="back" href="#${esc(s.cat)}">${ic("M19 12H5M11 6l-6 6 6 6")}${C[s.cat]?.[0]||''}</a><figure>${img(s,1)}${p?`<figcaption>${esc(p.cap)}. ફોટો: <a href="https://commons.wikimedia.org/wiki/File:${file(p.file)}" target="_blank" rel="noopener">${esc(p.by)}</a>, ${esc(p.lic)}, Wikimedia Commons</figcaption>`:''}</figure><h1>${esc(s.title)}</h1>${s.opinion?'<p class="op">આ તંત્રીની ભાજપ-સમર્થક અભિપ્રાય કૉલમ છે, સમાચાર નથી.</p>':''}<time>${C[s.cat]?.[0]||''} · ${day(s.time)}</time>${s.body.map(b=>`<p>${esc(b)}</p>`).join('')}<div class="src"><p>સ્રોત: ${src.join(', ')}</p></div><section class="share"><h2>આ સમાચાર શૅર કરો</h2><div><a style="--c:#128c4a" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(s.title+'\n'+url)}">${ic("M4 20l1.3-4A8 8 0 1 1 8.300 19z")}WhatsApp</a><a style="--c:#1866d8" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}">${ic("M4 12v7h16v-7M12 15V4M8 8l4-4 4 4")}Facebook</a><button type="button" style="--c:#c8202a" id="copy">${ic("M9 9h11v11H9zM5 15H4V4h11v1")}<span>લિંક કૉપી કરો</span></button></div></section>`;
+    $('copy').onclick=e=>{const t=e.currentTarget.querySelector('span');navigator.clipboard.writeText(url).then(()=>t.textContent='કૉપી થઈ ગઈ',()=>t.textContent='કૉપી ન થઈ')};
     scrollTo(0,0);return}
   const t=h&&h!=='home'&&$(h);if(t)t.scrollIntoView();else if(!first)scrollTo(0,0);
 }
