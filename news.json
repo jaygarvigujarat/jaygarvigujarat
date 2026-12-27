@@ -98,6 +98,28 @@
  ],
  "stories": [
   {
+   "id": "haridwar-ardh-kumbh-2027-dates",
+   "cat": "dharm",
+   "title": "હરિદ્વાર અર્ધકુંભ ૧૪ જાન્યુઆરીથી: મુખ્ય સ્નાનની તારીખો",
+   "body": [
+    "હરિદ્વારમાં ૨૦૨૭નો અર્ધકુંભ મેળો મકરસંક્રાંતિ, ૧૪ જાન્યુઆરીથી શરૂ થઈ ચૈત્રી પૂનમ, ૨૦ એપ્રિલ સુધી ચાલશે, એમ ડિસેમ્બરના અહેવાલો જણાવે છે.",
+    "અમૃત સ્નાન ૬ માર્ચ, ૮ માર્ચ અને ૧૪ એપ્રિલે છે; ૧૪ એપ્રિલનું સ્નાન મુખ્ય ગણાય છે. ૬, ૧૧ અને ૨૦ ફેબ્રુઆરી તથા ૭, ૧૫ અને ૨૦ એપ્રિલે પણ સ્નાન પર્વ છે. ૧૫ માર્ચના દેવડોળી સ્નાન વિશે અહેવાલોમાં ફરક છે.",
+    "ઑસ્ટ્રેલિયાથી જવાના હો તો ટિકિટ લેતાં પહેલાં ઉત્તરાખંડ સરકારની તાજી જાહેરાતમાં તારીખ ચકાસી લો."
+   ],
+   "sources": [
+    [
+     "Outlook Traveller",
+     "https://www.outlooktraveller.com/News/planning-a-trip-to-haridwar-kumbh-mela-2027-heres-everything-to-know"
+    ],
+    [
+     "HimbuMail",
+     "https://himbumail.com/culture/divinity-gods-goddess/haridwar-gears-up-for-20-crore-pilgrims"
+    ]
+   ],
+   "pic": "festival",
+   "time": "2026-12-27T15:43"
+  },
+  {
    "id": "ration-shops-strike-cbdc",
    "cat": "guj",
    "title": "૧ જાન્યુઆરીથી રેશન દુકાનદારોની હડતાળની ચીમકી",
@@ -784,7 +806,7 @@
   },
   {
    "id": "somnath-3d-show",
-   "cat": "guj",
+   "cat": "dharm",
    "pic": "carnival",
    "title": "સોમનાથમાં કૃષ્ણલીલાનો 3D વૉકિંગ શો શરૂ",
    "body": [
