@@ -98,6 +98,32 @@
  ],
  "stories": [
   {
+   "id": "sensex-nifty-close-24-dec",
+   "cat": "bazar",
+   "pic": "rupee",
+   "title": "નાતાલ પહેલાં સેન્સેક્સ ૭૮૬ પૉઇન્ટ ઘટીને બંધ",
+   "body": [
+    "ગુરુવાર, ૨૪ ડિસેમ્બરે સેન્સેક્સ ૭૮૬.૧૩ પૉઇન્ટ ઘટીને ૮૨,૧૭૯.૨૦ પર અને નિફ્ટી ૨૪૫.૬૦ પૉઇન્ટ ઘટીને ૨૫,૨૮૦.૪૦ પર બંધ રહ્યો. બંનેમાં આશરે એક ટકાનો ઘટાડો થયો.",
+    "IT અને રોજિંદા વપરાશની ચીજો બનાવતી કંપનીઓના શેર વધુ ઘટ્યા. ટેક મહિન્દ્રા ૩.૬૧% ઘટ્યો, જ્યારે અદાણી એન્ટરપ્રાઇઝિસ ૧.૧૯% વધ્યો. અમેરિકાની મોંઘવારી, ઊંચા વ્યાજદરની ચિંતા અને રજા પહેલાંનું ઓછું કામકાજ કારણ મનાય છે.",
+    "આ માહિતી માત્ર જાણકારી માટે છે, રોકાણ સલાહ નથી."
+   ],
+   "sources": [
+    [
+     "The Hawk",
+     "https://www.thehawk.in/share-market-today/2026-12-24"
+    ],
+    [
+     "Angel One",
+     "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3"
+    ],
+    [
+     "KC Securities",
+     "https://kcsecurities.com/news-detail/stock-market-today-24-dec-2026/"
+    ]
+   ],
+   "time": "2026-12-27T17:41"
+  },
+  {
    "id": "surat-rough-diamond-sale",
    "cat": "guj",
    "tag": "સુરત હીરા",

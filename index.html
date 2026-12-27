@@ -129,6 +129,7 @@ footer{background:#1b1a17;color:#f4f0e9;font-size:15px;padding-block:24px}footer
 .hj{display:flex;flex-wrap:wrap;gap:8px;margin:0}.hj button{min-height:44px;padding:0 14px;border:2px solid #2e7d32;background:transparent;color:var(--ink);font:600 16px 'Hind Vadodara',sans-serif;cursor:pointer}
 #sah .cat{scroll-margin-top:52px}.hf{margin:0}.hf img{width:100%;aspect-ratio:16/10;object-fit:cover}.hf figcaption{font-size:14px;color:var(--mut);padding-top:4px}
 .hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px 36px}.hg h3{font-size:22px;border-left:0}.hg ul{margin:8px 0 0;padding-left:20px}.hg li{margin:0 0 8px}.hs{font-size:14px;margin:8px 0 0;color:var(--mut)}.hs a{color:var(--redt)}
+.mk{width:100%;max-width:820px;border-collapse:collapse;font-variant-numeric:tabular-nums}.mk th,.mk td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}.mk th{font-size:15px;color:var(--mut)}.mk th:first-child,.mk td:first-child{text-align:left}.mk small{color:var(--mut)}
 .art .ch{font-size:26px;margin-top:22px}
 </style>
 <section class="w" id="sah" hidden></section>
@@ -137,8 +138,8 @@ footer{background:#1b1a17;color:#f4f0e9;font-size:15px;padding-block:24px}footer
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),gd=s=>String(s).replace(/\d/g,d=>'૦૧૨૩૪૫૬૭૮૯'[d]);
-const C={guj:['ગુજરાત','#c8202a'],dharm:['ધર્મ અને સંસ્કૃતિ','#b8500a'],ind:['ભારત','#e4570f'],pol:['રાજકારણ','#6a3d9a'],aus:['ઑસ્ટ્રેલિયા','#1769a0'],tech:['ભારતીય વિજ્ઞાન અને ટેક્નોલૉજી','#00798c'],health:['આરોગ્ય','#2e7d32'],lit:['ગુજરાતી સાહિત્ય','#8a4b08'],gfilm:['ગુજરાતી ફિલ્મ અને રંગમંચ','#a3165a'],world:['વિશ્વ','#2b3190'],war:['યુદ્ધ અને ક્રાઇમ','#444'],sport:['રમતગમત','#0b7a43'],film:['બૉલિવૂડ અને મનોરંજન','#a3165a']};
-const home=k=>k==='lit'||k==='gfilm'?'sahitya':k==='health'?'arogya':k==='dharm'?'dharmik':k; // literature, Gujarati film and theatre share one page
+const C={guj:['ગુજરાત','#c8202a'],dharm:['ધર્મ અને સંસ્કૃતિ','#b8500a'],ind:['ભારત','#e4570f'],bazar:['શેરબજાર અને રોકાણ','#0b6e4f'],pol:['રાજકારણ','#6a3d9a'],aus:['ઑસ્ટ્રેલિયા','#1769a0'],tech:['ભારતીય વિજ્ઞાન અને ટેક્નોલૉજી','#00798c'],health:['આરોગ્ય','#2e7d32'],lit:['ગુજરાતી સાહિત્ય','#8a4b08'],gfilm:['ગુજરાતી ફિલ્મ અને રંગમંચ','#a3165a'],world:['વિશ્વ','#2b3190'],war:['યુદ્ધ અને ક્રાઇમ','#444'],sport:['રમતગમત','#0b7a43'],film:['બૉલિવૂડ અને મનોરંજન','#a3165a']};
+const home=k=>k==='lit'||k==='gfilm'?'sahitya':k==='health'?'arogya':k==='dharm'?'dharmik':k==='bazar'?'sherbazar':k; // literature, Gujarati film and theatre share one page
 const M=['જાન્યુઆરી','ફેબ્રુઆરી','માર્ચ','એપ્રિલ','મે','જૂન','જુલાઈ','ઑગસ્ટ','સપ્ટેમ્બર','ઑક્ટોબર','નવેમ્બર','ડિસેમ્બર'],W=['રવિવાર','સોમવાર','મંગળવાર','બુધવાર','ગુરુવાર','શુક્રવાર','શનિવાર'];
 const now=new Date(Date.now()+36e6),today=now.toISOString().slice(0,10); // Brisbane, UTC+10
 const day=t=>{const[y,m,d]=t.slice(0,10).split('-').map(Number);return gd(`${d} ${M[m-1]} ${y}`)},wd=t=>W[new Date(t.slice(0,10)+'T00:00Z').getUTCDay()];
@@ -147,16 +148,20 @@ const draw=s=>`pics/${encodeURIComponent(s.pic||'news')}.svg`;
 const img=(s,big,lazy)=>`<img src="${s.photo?.img?`photos/${encodeURIComponent(s.photo.img)}.jpg`:draw(s)}" data-f="${draw(s)}" alt="${esc(s.photo?.cap)}" ${s.photo?.pos?`style="object-position:${esc(s.photo.pos)}"`:''} ${lazy?'loading="lazy"':''}>`;
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&t.dataset.f){t.src=t.dataset.f;delete t.dataset.f}},true);
 const card=s=>`<a class="card" href="#s-${esc(s.id)}">${img(s,0,1)}<h3>${esc(s.title)}</h3><time>${day(s.time)}</time></a>`;
-let S=[],ED=[],N=null,H=null,D=null,PN='';
+let S=[],ED=[],N=null,H=null,D=null,B=null,K=null,PN='';
 const hb=()=>H?`<a class="nv" href="#arogya">${img(H,0,1)}<div><span>કસરત · ઘરેલુ નુસખા · આયુર્વેદ · તબીબી સલાહ</span><h3>${esc(H.title)}</h3><p>બાળકો, સ્ત્રીઓ, પુરુષો અને વડીલો માટે</p><b>સલાહ વાંચો</b></div></a>`:'';
 // today's weekday, tithi (from the panchang text) and any festival on that tithi
 const dn=()=>{const w=D.vaar[new Date(today+'T00:00Z').getUTCDay()],m=PN.match(/^((?:અધિક )?\S+) (?:(સુદ|વદ) ([૦-૯]+)|(અમાસ))/),k=m&&(m[4]?'30':String([...m[3]].map(c=>'૦૧૨૩૪૫૬૭૮૯'.indexOf(c)).join(''))),t=k&&D.tithi[k];return{w,t,tn:m&&t?`${m[1]} ${m[2]?m[2]+' ':''}${t.n}`:'',tx:t?(m[2]==='સુદ'?t.sud:t.vad)||t.t:'',f:m&&D.fest[m[0]]||''}};
 const db=()=>{if(!D)return'';const x=dn();return`<a class="nv" href="#dharmik">${img(D,0,1)}<div><span>આજનું ધાર્મિક મહત્ત્વ · ${esc(x.w.n)}${x.tn?' · '+esc(x.tn):''}</span><h3>${esc(x.f||x.w.d)}</h3><p>${esc(x.w.t)} ${esc(x.tx)}</p><b>વધુ વાંચો</b></div></a>`};
+// share market panel; the tip changes each day by itself
+const up=x=>`<b style="color:${/^[-−]/.test(x)?'var(--redt)':/^\+/.test(x)?'#2e7d32':'inherit'}">${esc(x)}</b>`;
+const tip=()=>{const l=K.groups.flatMap(x=>x.i);return l[Math.floor(Date.parse(today)/864e5)%l.length]};
+const bb=()=>B&&K?`<a class="nv" href="#sherbazar">${img(K,0,1)}<div><span>બજાર બંધ · ${day(B.date)}</span><h3>${B.index.map(x=>esc(x[0]+': '+x[1])).join('<br>')}</h3><p>આજની ટિપ: ${esc(tip())}</p><b>ટોચની ૧૦ કંપની અને કૉમોડિટી જુઓ</b></div></a>`:'';
 const novel=()=>{const p=N?.parts?.at(-1);return p?`<a class="nv" href="#novel-${p.n}">${img(N,0,1)}<div><span>હપ્તાવાર નવલકથા</span><h3>${esc(N.title)}</h3><p>${esc(N.author)}</p><b>ભાગ ${gd(p.n)} વાંચો</b></div></a>`:''};
 $('today').textContent=wd(today)+', '+day(today);
-const IC={home:'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10',guj:'M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',dharm:'M12 3c2.500 3 3 4.500 3 6a3 3 0 0 1-6 0c0-1.500.5-3 3-6zM3 14h18c-1 4-4.500 6-9 6s-8-2-9-6z',ind:'M5 21V4M5 4h14l-3 4 3 4H5',pol:'M3 9l9-5 9 5zM5 20h14M6 9v8M10 9v8M14 9v8M18 9v8',aus:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2',tech:'M10 3h4M11 3v6l-6 10a1.500 1.500 0 0 0 1.300 2h11.400a1.500 1.500 0 0 0 1.300-2L13 9V3M8 15h8',health:'M12 20S3 14.500 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 14.500 12 20 12 20z',lit:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',world:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',war:'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM12 8v5M12 16.500v.1',sport:'M4 20l3-3M6 15l9-11 4 3-10 11zM18 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4',film:'M3 9h18v11H3zM3 9l1-5 17 2-1 3M8 5l-1 4M14 5l-1 4',paper:'M4 4h13v16H6a2 2 0 0 1-2-2zM17 9h3v9a2 2 0 0 1-3 2M7 8h7M7 12h7M7 16h4',rashi:'M12 3l2.600 6 6.400.6-4.800 4.300 1.400 6.300L12 17l-5.600 3.200 1.400-6.300L3 9.600 9.400 9z'};
+const IC={home:'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10',guj:'M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',dharm:'M12 3c2.500 3 3 4.500 3 6a3 3 0 0 1-6 0c0-1.500.5-3 3-6zM3 14h18c-1 4-4.500 6-9 6s-8-2-9-6z',ind:'M5 21V4M5 4h14l-3 4 3 4H5',bazar:'M4 20h16M4 16l5-5 4 3 7-8M15 6h5v5',pol:'M3 9l9-5 9 5zM5 20h14M6 9v8M10 9v8M14 9v8M18 9v8',aus:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2',tech:'M10 3h4M11 3v6l-6 10a1.500 1.500 0 0 0 1.300 2h11.400a1.500 1.500 0 0 0 1.300-2L13 9V3M8 15h8',health:'M12 20S3 14.500 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 14.500 12 20 12 20z',lit:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',world:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',war:'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM12 8v5M12 16.500v.1',sport:'M4 20l3-3M6 15l9-11 4 3-10 11zM18 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4',film:'M3 9h18v11H3zM3 9l1-5 17 2-1 3M8 5l-1 4M14 5l-1 4',paper:'M4 4h13v16H6a2 2 0 0 1-2-2zM17 9h3v9a2 2 0 0 1-3 2M7 8h7M7 12h7M7 16h4',rashi:'M12 3l2.600 6 6.400.6-4.800 4.300 1.400 6.300L12 17l-5.600 3.200 1.400-6.300L3 9.600 9.400 9z'};
 const nl=(u,i,c,t)=>`<a href="${u}" style="--c:${c}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${IC[i]}"/></svg>${t}</a>`;
-$('nav').innerHTML=nl('#home','home','#c8202a','મુખ્ય')+Object.entries(C).filter(([k])=>k!=='gfilm').map(([k,c])=>nl('#'+home(k),k,c[1],{dharm:'ધાર્મિક',lit:'સાહિત્ય અને રંગમંચ',tech:'વિજ્ઞાન-ટેક્નોલૉજી',war:'યુદ્ધ-ક્રાઇમ',film:'બૉલિવૂડ'}[k]||c[0])).join('')+nl('epaper.html','paper','#8a6200','ઈ-પેપર')+nl('#rashi','rashi','#6a3d9a','રાશિફળ');
+$('nav').innerHTML=nl('#home','home','#c8202a','મુખ્ય')+Object.entries(C).filter(([k])=>k!=='gfilm').map(([k,c])=>nl('#'+home(k),k,c[1],{dharm:'ધાર્મિક',bazar:'શેરબજાર',lit:'સાહિત્ય અને રંગમંચ',tech:'વિજ્ઞાન-ટેક્નોલૉજી',war:'યુદ્ધ-ક્રાઇમ',film:'બૉલિવૂડ'}[k]||c[0])).join('')+nl('epaper.html','paper','#8a6200','ઈ-પેપર')+nl('#rashi','rashi','#6a3d9a','રાશિફળ');
 function render(d){
   S=d.stories;PN=d.rashi_date===today?d.panchang||'':'';const L=S.find(s=>s.id===d.lead)||S[0];
   $('lead').innerHTML=`<a class="lead" href="#s-${esc(L.id)}">${img(L,1)}<h1>${esc(L.title)}</h1><p>${esc(L.body[0])}</p><time>${day(L.time)}</time></a>`;
@@ -164,7 +169,7 @@ function render(d){
   $('tr').firstElementChild.innerHTML='<b>ટ્રેન્ડિંગ</b>'+tg.map(s=>`<a href="#s-${esc(s.id)}">${esc(s.tag)}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>`).join('');
   $('now').innerHTML=S.filter(s=>s!==L&&!s.opinion).slice(0,8).map(s=>`<li><a href="#s-${esc(s.id)}"><time>${C[s.cat]?.[0]||''}</time>${esc(s.title)}</a></li>`).join('');
   $('rates').innerHTML=d.rates.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div>`).join('')+'<p>આ માહિતી માત્ર જાણકારી માટે છે, રોકાણ સલાહ નથી.</p>';
-  $('cats').innerHTML=Object.entries(C).map(([k,c])=>{const a=S.filter(s=>s.cat===k&&s!==L),n=a.length>7?8:a.length>3?4:a.length;return n||k==='health'&&H||k==='dharm'&&D?`<section class="cat" id="${k}" style="--c:${c[1]}"><h2>${home(k)===k?c[0]:`<a href="#${home(k)}">${c[0]}</a>`}</h2>${k==='lit'?novel():k==='health'?hb():k==='dharm'?db():''}<div class="g">${a.slice(0,n).map(card).join('')}</div>${a.length>n?`<button class="more" data-k="${k}" data-n="${n}">${c[0]}ના વધુ સમાચાર</button>`:''}</section>`:''}).join('');
+  $('cats').innerHTML=Object.entries(C).map(([k,c])=>{const a=S.filter(s=>s.cat===k&&s!==L),n=a.length>7?8:a.length>3?4:a.length;return n||k==='health'&&H||k==='dharm'&&D||k==='bazar'&&B&&K?`<section class="cat" id="${k}" style="--c:${c[1]}"><h2>${home(k)===k?c[0]:`<a href="#${home(k)}">${c[0]}</a>`}</h2>${k==='lit'?novel():k==='health'?hb():k==='dharm'?db():k==='bazar'?bb():''}<div class="g">${a.slice(0,n).map(card).join('')}</div>${a.length>n?`<button class="more" data-k="${k}" data-n="${n}">${c[0]}ના વધુ સમાચાર</button>`:''}</section>`:''}).join('');
   if(d.rashi_date===today){$('rashi').hidden=false;$('pan').textContent=d.panchang;$('z').innerHTML=d.rashi.map((r,i)=>`<div><img src="rashi/${i+1}.svg" width="60" height="72" alt=""><h3>${esc(r[0])} <span>(${esc(r[1])})</span></h3><p>${esc(r[2])}</p></div>`).join('')}
 }
 $('sah').addEventListener('click',e=>{const j=e.target.dataset?.j;if(j)$('hp'+j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
@@ -176,10 +181,10 @@ function editions(){
 function route(first){
   const h=location.hash.slice(1),s=h.startsWith('s-')&&S.find(x=>x.id===h.slice(2)),A=$('art-view');
   if(/^\d{4}-\d\d-\d\d$|^(juna|vishe)$/.test(h)){location.replace('epaper.html#'+h);return}
-  const v=h==='sahitya'?'page':h==='arogya'&&H?'health':h==='dharmik'&&D?'dharm':/^novel(-\d+)?$/.test(h)&&N?'novel':'';
-  $('sah').hidden=v!=='page'&&v!=='health'&&v!=='dharm';A.hidden=!s&&v!=='novel';$('home-view').hidden=!!(s||v);
-  document.title=(s?s.title+' | ':v==='page'?'સાહિત્ય, ફિલ્મ અને રંગમંચ | ':v==='health'?'આરોગ્ય | ':v==='dharm'?'ધર્મ અને સંસ્કૃતિ | ':v?N.title+' | ':'')+'જય ગરવી ગુજરાત'+(s||v?'':': ગુજરાતી સમાચાર');
-  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+(s?home(s.cat):v==='health'?'arogya':v==='dharm'?'dharmik':v?'sahitya':h||'home'))));
+  const v=h==='sahitya'?'page':h==='arogya'&&H?'health':h==='dharmik'&&D?'dharm':h==='sherbazar'&&B&&K?'bazar':/^novel(-\d+)?$/.test(h)&&N?'novel':'';
+  $('sah').hidden=v!=='page'&&v!=='health'&&v!=='dharm'&&v!=='bazar';A.hidden=!s&&v!=='novel';$('home-view').hidden=!!(s||v);
+  document.title=(s?s.title+' | ':v==='page'?'સાહિત્ય, ફિલ્મ અને રંગમંચ | ':v==='health'?'આરોગ્ય | ':v==='dharm'?'ધર્મ અને સંસ્કૃતિ | ':v==='bazar'?'શેરબજાર અને રોકાણ | ':v?N.title+' | ':'')+'જય ગરવી ગુજરાત'+(s||v?'':': ગુજરાતી સમાચાર');
+  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+(s?home(s.cat):v==='health'?'arogya':v==='dharm'?'dharmik':v==='bazar'?'sherbazar':v?'sahitya':h||'home'))));
   if(v==='page'){
     $('sah').innerHTML=`<h1>સાહિત્ય, ફિલ્મ અને રંગમંચ</h1>${novel()}${['lit','gfilm'].map(k=>{const a=S.filter(x=>x.cat===k);return a.length?`<section class="cat" style="--c:${C[k][1]}"><h2>${C[k][0]}</h2><div class="g">${a.map(card).join('')}</div></section>`:''}).join('')}`;
     scrollTo(0,0);return}
@@ -190,6 +195,10 @@ function route(first){
   if(v==='dharm'){
     const a=S.filter(x=>x.cat==='dharm'),x=dn(),o=(t,b)=>`<section class="cat" style="--c:${C.dharm[1]}"><h2>${t}</h2>${b}</section>`,ul=l=>`<ul>${l.map(y=>`<li>${esc(y)}</li>`).join('')}</ul>`;
     $('sah').innerHTML=`<h1>${esc(D.title)}</h1><p class="hi">${esc(D.intro)}</p>${o('આજનું મહત્ત્વ',`<div class="hg"><div><h3>${esc(x.w.n)}: ${esc(x.w.d)}</h3><p>${esc(x.w.t)}</p>${ul(x.w.i)}</div>${x.t?`<div><h3>${esc(x.tn)}: ${esc(x.t.d)}</h3>${x.f?`<p><b>${esc(x.f)}</b></p>`:''}<p>${esc(x.tx)}</p><p class="hs">${esc(PN)}</p></div>`:''}</div>`)}${a.length?o('ધાર્મિક સમાચાર',`<div class="g">${a.map(card).join('')}</div>`):''}${o('સાત વારનું મહત્ત્વ',`<div class="hg">${D.vaar.map(y=>`<div><h3>${esc(y.n)}: ${esc(y.d)}</h3><p>${esc(y.t)}</p>${ul(y.i)}</div>`).join('')}</div>`)}${o('તિથિનું મહત્ત્વ',`<div class="hg">${Object.values(D.tithi).map(y=>`<div><h3>${esc(y.n)}: ${esc(y.d)}</h3><p>${esc(y.t||y.sud+' '+y.vad)}</p></div>`).join('')}</div>`)}<p class="hn">${esc(D.note)}</p><p class="hs">સ્રોત: ${D.sources.map(l=>`<a href="${esc(safe(l[1]))}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join(', ')}</p>`;
+    scrollTo(0,0);return}
+  if(v==='bazar'){
+    const a=S.filter(x=>x.cat==='bazar'),o=(t,b)=>`<section class="cat" style="--c:${C.bazar[1]}"><h2>${t}</h2>${b}</section>`,sr=l=>`<p class="hs">સ્રોત: ${l.map(y=>`<a href="${esc(safe(y[1]))}" target="_blank" rel="noopener">${esc(y[0])}</a>`).join(', ')}</p>`,tb=(hd,rows)=>`<table class="mk"><thead><tr>${hd.map(y=>`<th scope="col">${y}</th>`).join('')}</tr></thead><tbody>${rows.map(y=>`<tr>${y.map(z=>`<td>${z}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    $('sah').innerHTML=`<h1>${esc(K.title)}</h1><p class="hi">${esc(K.intro)}</p><p class="urg">${esc(K.note)}</p>${o('બજારનો છેલ્લો બંધ · '+day(B.date),tb(['સૂચકાંક','બંધ','ફેરફાર'],B.index.map(y=>[esc(y[0]),esc(y[1]),up(y[2])])))}${o('ટોચની ૧૦ કંપની',`<p>નિફ્ટી ૫૦ની કંપનીઓ, બજાર મૂલ્ય પ્રમાણે. આ કદનો ક્રમ છે, ખરીદીની ભલામણ નથી.</p>`+tb(['કંપની','શેરનો ભાવ','બજાર મૂલ્ય (₹ લાખ કરોડ)'],B.shares.map((y,i)=>[gd(i+1)+'. '+esc(y[0]),esc(y[1]),esc(y[2])])))}${o('૧૦ કૉમોડિટીના ભાવ',`<p>MCXના વાયદા ભાવ, ${day(B.gdate||B.date)}ના બંધ પ્રમાણે.</p>`+tb(['કૉમોડિટી','ભાવ','ફેરફાર'],B.goods.map(y=>[esc(y[0])+` <small>(${esc(y[1])})</small>`,esc(y[2]),up(y[3])]))+sr(B.sources))}${o('રોકાણકારો માટે ટિપ્સ',`<div class="hg">${K.groups.map(y=>`<div><h3>${esc(y.t)}</h3><ul>${y.i.map(z=>`<li>${esc(z)}</li>`).join('')}</ul></div>`).join('')}</div>`+sr(K.sources))}${a.length?o('બજારના સમાચાર',`<div class="g">${a.map(card).join('')}</div>`):''}`;
     scrollTo(0,0);return}
   if(v==='novel'){
     const P=N.parts,i=Math.max(0,P.findIndex(x=>x.n===+h.slice(6))),p=P[i],q=N.photo,go=(x,t)=>x?`<a class="btn" href="#novel-${x.n}">${t}</a>`:'';
@@ -205,7 +214,7 @@ function route(first){
   const t=h&&h!=='home'&&$(h);if(t)t.scrollIntoView();else if(!first)scrollTo(0,0);
 }
 const get=u=>fetch(u,{cache:'no-store'}).then(r=>r.json());
-Promise.all([get('news.json'),get('novel.json').catch(()=>null),get('health.json').catch(()=>null),get('dharm.json').catch(()=>null)]).then(([d,n,q,r])=>{N=n;H=q;D=r;render(d);route(true);addEventListener('hashchange',()=>route())}).catch(()=>{$('lead').textContent='સમાચાર લોડ થઈ શક્યા નથી. પાનું ફરી ખોલો.'});
+Promise.all([get('news.json'),get('novel.json').catch(()=>null),get('health.json').catch(()=>null),get('dharm.json').catch(()=>null),get('market.json').catch(()=>null),get('rokan.json').catch(()=>null)]).then(([d,n,q,r,m,k])=>{N=n;H=q;D=r;B=m;K=k;render(d);route(true);addEventListener('hashchange',()=>route())}).catch(()=>{$('lead').textContent='સમાચાર લોડ થઈ શક્યા નથી. પાનું ફરી ખોલો.'});
 get('editions.json').then(l=>{ED=l.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.date)).sort((a,b)=>a.date<b.date?1:-1);editions()}).catch(()=>$('epaper').remove());
 }
 </script>
