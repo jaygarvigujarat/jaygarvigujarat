@@ -252,5 +252,41 @@
   "img": "screen",
   "pos": "50% 30%",
   "tags": "cinema film gujarati movie theatre screen"
+ },
+ "yoga": {
+  "file": "Yoga in the Park (c897f532-6971-4776-8e62-95961beb491d).jpg",
+  "by": "NPS Photo",
+  "lic": "Public domain",
+  "cap": "ફાઇલ તસવીર: બગીચામાં યોગ",
+  "img": "yoga",
+  "pos": "50% 75%",
+  "tags": "yoga exercise health park fitness"
+ },
+ "spices": {
+  "file": "Spices in an Indian kitchen.JPG",
+  "by": "Dharmadhyaksha",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: રસોડાનો મસાલાનો ડબ્બો",
+  "img": "spices",
+  "pos": "50% 55%",
+  "tags": "spices home remedy ayurveda turmeric kitchen food"
+ },
+ "vegetables": {
+  "file": "Fresh vegetables (7637461480).jpg",
+  "by": "shankar s.",
+  "lic": "CC BY 2.0",
+  "cap": "ફાઇલ તસવીર: તાજાં શાકભાજી",
+  "img": "vegetables",
+  "pos": "50% 65%",
+  "tags": "vegetables food diet nutrition market"
+ },
+ "stethoscope": {
+  "file": "Doctors stethoscope 1.jpg",
+  "by": "Stethoscopes",
+  "lic": "CC BY-SA 3.0",
+  "cap": "ફાઇલ તસવીર: ડૉક્ટરનું સ્ટેથોસ્કોપ",
+  "img": "stethoscope",
+  "pos": "50% 60%",
+  "tags": "doctor medicine health hospital check"
  }
 }
