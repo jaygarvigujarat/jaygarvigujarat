@@ -117,7 +117,8 @@
     ]
    ],
    "pic": "festival",
-   "time": "2026-12-27T15:43"
+   "time": "2026-12-27T15:43",
+   "tag": "અર્ધકુંભ ૨૦૨૭"
   },
   {
    "id": "ration-shops-strike-cbdc",
@@ -143,7 +144,8 @@
     ]
    ],
    "pic": "meet",
-   "time": "2026-12-27T11:26"
+   "time": "2026-12-27T11:26",
+   "tag": "રેશન હડતાળ"
   },
   {
    "id": "gandhinagar-taluka-png",
@@ -197,7 +199,8 @@
     "cap": "ફાઇલ તસવીર: કચ્છનું રણ",
     "img": "kutch",
     "pos": "bottom"
-   }
+   },
+   "tag": "કાતિલ ઠંડી"
   },
   {
    "id": "cyclone-warning",
@@ -226,7 +229,8 @@
     "lic": "Public domain",
     "cap": "ફાઇલ તસવીર: ૨૦૨૩નું ચક્રવાત જૅસ્પર, ઉપગ્રહમાંથી",
     "img": "cyclone"
-   }
+   },
+   "tag": "ચક્રવાત"
   },
   {
    "id": "ukraine-new-year-strike-warning",
@@ -248,7 +252,8 @@
     ]
    ],
    "pic": "world",
-   "time": "2026-12-27T10:41"
+   "time": "2026-12-27T10:41",
+   "tag": "રશિયા-યુક્રેન"
   },
   {
    "id": "maroochy-river-boat-rescue",
@@ -306,7 +311,8 @@
     ]
    ],
    "pic": "cricket",
-   "time": "2026-12-27T10:41"
+   "time": "2026-12-27T10:41",
+   "tag": "બૉક્સિંગ ડે ટેસ્ટ"
   },
   {
    "id": "summer-heat-family-risk",
@@ -583,7 +589,8 @@
     "lic": "CC BY-SA 3.0",
     "cap": "ફાઇલ તસવીર: પુણેનું ક્રિકેટ સ્ટેડિયમ",
     "img": "pune-stadium"
-   }
+   },
+   "tag": "IND vs SL"
   },
   {
    "id": "king-box-office",
@@ -607,7 +614,8 @@
     "lic": "CC BY-SA 4.0",
     "cap": "ફાઇલ તસવીર: એક સિનેમાગૃહ",
     "img": "cinema"
-   }
+   },
+   "tag": "શાહરુખની ‘કિંગ’"
   },
   {
    "id": "isro-technology-transfer",
