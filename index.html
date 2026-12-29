@@ -60,6 +60,18 @@ html{scroll-padding-top:12px}#cats .g,#sah .g{grid-template-columns:repeat(auto-
 
 <main id="home-view">
 <style>
+.vh{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;padding-block:22px 4px}.vh:empty{display:none}
+.vc{position:relative;display:block;color:#fff;text-decoration:none;background:#0c1433;border-radius:10px;overflow:hidden}.vc img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.vc div{padding:14px 20px 20px}.vc span{color:#ffd36b;font-weight:600}.vc h2{font-size:clamp(28px,3.4vw,42px);line-height:1.2;margin:2px 0 4px}.vc p{margin:0 0 10px;line-height:1.5}.vc b{display:inline-block;background:#ffd36b;color:#1b1a17;border-radius:8px;padding:7px 15px}
+#vsh{max-width:1080px;padding-block:22px 40px}#vsh>h1{font-size:clamp(32px,5vw,54px);line-height:1.15;margin:16px 0 6px}.vhero{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:10px;display:block}.vin{font-size:20px;color:var(--mut);margin:0 0 18px;max-width:62ch}
+.vj{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}.vj button{font:inherit;font-weight:600;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:7px 16px;cursor:pointer}
+.vs{margin:0 0 42px;scroll-margin-top:64px}.vs h2{font-size:clamp(28px,3.6vw,40px);margin:14px 0 4px;color:var(--ink);border-bottom:4px solid var(--c)}.vs>img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:10px;display:block}
+.vt{list-style:none;margin:0;padding:0}.vt li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 22px;padding:14px 0;border-bottom:1px solid var(--line)}.vt b{font-size:19px}.vt p{margin:0;font-size:18px;line-height:1.65}
+.zg{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:16px;margin:0 0 30px}.zg button{font:inherit;color:#fff;text-align:left;padding:0;border:0;border-radius:10px;overflow:hidden;background:#241a2c;cursor:pointer}.zg img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.zg span{display:block;padding:8px 12px 11px;line-height:1.35}.zg strong{display:block;font-size:22px}.zg i{font-style:normal;color:#ffd36b;font-weight:600}
+.zr{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:0 28px;margin:0 0 44px;scroll-margin-top:64px;align-items:start}.zr>img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px}.zr h2{font-size:clamp(32px,4vw,46px);margin:0}.zl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}.zl b{min-width:42px;text-align:center;font-size:24px;line-height:1.5;background:var(--blue);color:#fff;border-radius:8px;padding:2px 10px}.zs{color:var(--mut);margin:0}.zr dl{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:14px 0 0}.zr dl div:last-child{grid-column:1/-1}.zr dl div{padding:12px 0;border-top:1px solid var(--line)}.zr dt{font-weight:600;color:var(--redt);font-size:18px}.zr dd{margin:2px 0 0;font-size:18px;line-height:1.65}.zr .sr{font-size:20px;line-height:1.6;margin:8px 0 0}
+.gc{background:var(--soft);border-radius:10px;padding:16px 20px;margin:0 0 28px}.gc h2{font-size:26px;margin:0 0 6px}.gc p{margin:4px 0;font-size:18px;line-height:1.6}.vn{color:var(--mut);line-height:1.6}
+@media(max-width:700px){.zr{grid-template-columns:minmax(0,1fr)}.zr>img{margin-bottom:12px}.zr dl{grid-template-columns:minmax(0,1fr)}.vt li{grid-template-columns:minmax(0,1fr)}.zg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
 .top{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:28px;padding-block:22px 30px}
 .lead{text-decoration:none;display:block}.lead img{width:100%;aspect-ratio:16/8.6;object-fit:cover;background:var(--soft)}
 .lead h1{font-size:clamp(29px,4.2vw,46px);margin:14px 0 8px}.lead p{margin:0 0 6px;max-width:68ch}
@@ -79,6 +91,7 @@ html{scroll-padding-top:12px}#cats .g,#sah .g{grid-template-columns:repeat(auto-
 .tr a:hover{background:var(--soft);border-color:var(--red)}.tr svg{width:14px;height:14px;color:var(--mut)}
 @media(min-width:1000px){.tr .w{flex-wrap:wrap;height:65px;overflow:hidden;row-gap:20px}}
 </style>
+<div class="w vh" id="vh"></div>
 <section class="tr" id="tr" aria-label="ટ્રેન્ડિંગ વિષયો" hidden><div class="w"></div></section>
 <div class="w top"><div id="lead"></div><div class="now"><h2>તાજા સમાચાર</h2><ol id="now"></ol></div></div>
 <section class="rates" aria-label="બજાર ભાવ"><div class="w" id="rates"></div></section>
@@ -133,6 +146,7 @@ footer{background:#1b1a17;color:#f4f0e9;font-size:15px;padding-block:24px}footer
 .art .ch{font-size:26px;margin-top:22px}
 </style>
 <section class="w" id="sah" hidden></section>
+<section class="w" id="vsh" hidden></section>
 <article class="art" id="art-view" hidden></article></div>
 <footer><div class="w"><span>તંત્રી: યજુવેન્દ્રસિંહ પરમાર, સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</span><span>સંપર્ક અને સુધારા: jaygarvig@gmail.com</span><a href="epaper.html#vishe">અમારા વિશે</a><a href="#app">ઍપ ડાઉનલોડ કરો</a><span>તસવીરો ફાઇલ તસવીરો છે; ફોટોગ્રાફરનું નામ દરેક સમાચારમાં. કમ્પ્યુટરથી બનાવેલાં ચિત્રો પ્રતીકાત્મક છે.</span></div></footer>
 <script>
@@ -158,6 +172,13 @@ const up=x=>`<b style="color:${/^[-−]/.test(x)?'var(--redt)':/^\+/.test(x)?'#2
 const tip=()=>{const l=K.groups.flatMap(x=>x.i);return l[Math.floor(Date.parse(today)/864e5)%l.length]};
 const bb=()=>B&&K?`<a class="nv" href="#sherbazar">${img(K,0,1)}<div><span>બજાર બંધ · ${day(B.date)}</span><h3>${B.index.map(x=>esc(x[0]+': '+x[1])).join('<br>')}</h3><p>આજની ટિપ: ${esc(tip())}</p><b>ટોચની ૧૦ કંપની અને કૉમોડિટી જુઓ</b></div></a>`:'';
 const novel=()=>{const p=N?.parts?.at(-1);return p?`<a class="nv" href="#novel-${p.n}">${img(N,0,1)}<div><span>હપ્તાવાર નવલકથા</span><h3>${esc(N.title)}</h3><p>${esc(N.author)}</p><b>ભાગ ${gd(p.n)} વાંચો</b></div></a>`:''};
+let V=null; // new-year special (varsh.json), shown only between its two Brisbane times
+const vim=(a,l)=>`<img src="art/${encodeURIComponent(a)}.jpg" ${l?'loading="lazy"':''} alt="">`,vsrc=x=>`<p class="vn">ચિત્રો પ્રતીકાત્મક અને કમ્પ્યુટરથી બનાવેલાં છે. સ્રોત: ${x.map(([n,u])=>`<a href="${esc(safe(u))}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')}</p>`;
+const vcard=(h,x)=>`<a class="vc" href="#${h}">${vim(x.art)}<div><span>${esc(x.kick)}</span><h2>${esc(x.title)}</h2><p>${esc(x.intro)}</p><b>${esc(x.btn)}</b></div></a>`;
+const vback=()=>`<a class="back" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>મુખ્ય</a>`;
+const vrecap=x=>`${vback()}${vim(x.art).replace('<img','<img class="vhero"')}<h1>${esc(x.title)}</h1><p class="vin">${esc(x.intro)}</p><p class="vj">${x.sections.map((s,i)=>`<button type="button" data-v="v${i}">${esc(s.h)}</button>`).join('')}</p>${x.sections.map((s,i)=>`<section class="vs" id="v${i}" style="--c:${C[s.c]?.[1]||'#444'}">${vim(s.art,1)}<h2>${esc(s.h)}</h2><ul class="vt">${s.items.map(([d,p])=>`<li><b>${esc(d)}</b><p>${esc(p)}</p></li>`).join('')}</ul></section>`).join('')}${vsrc(x.sources)}`;
+const vrashi=x=>`${vback()}<h1>${esc(x.title)}</h1><p class="vin">${esc(x.intro)}</p><div class="zg">${x.items.map((z,i)=>`<button type="button" data-v="z${i}">${vim(z.art,1)}<span><strong>${esc(z.n)}</strong><i>${esc(z.l)}</i></span></button>`).join('')}</div><div class="gc"><h2>${esc(x.gh)}</h2>${x.gochar.map(([a,b])=>`<p><b>${esc(a)}:</b> ${esc(b)}</p>`).join('')}</div>${x.items.map((z,i)=>`<section class="zr" id="z${i}">${vim(z.art,1)}<div><h2>${esc(z.n)}</h2><div class="zl">${z.l.split(', ').map(c=>`<b>${esc(c)}</b>`).join('')}</div><p class="zs">રાશિ સ્વામી: ${esc(z.s)}</p><p class="sr">${esc(z.parts[0][1])}</p></div><dl>${z.parts.slice(1).map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></section>`).join('')}<p class="vn">${esc(x.note)}</p>${vsrc(x.sources)}`;
+$('vsh').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b)$(b.dataset.v).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 $('today').textContent=wd(today)+', '+day(today);
 const IC={home:'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10',guj:'M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',dharm:'M12 3c2.500 3 3 4.500 3 6a3 3 0 0 1-6 0c0-1.500.5-3 3-6zM3 14h18c-1 4-4.500 6-9 6s-8-2-9-6z',ind:'M5 21V4M5 4h14l-3 4 3 4H5',bazar:'M4 20h16M4 16l5-5 4 3 7-8M15 6h5v5',pol:'M3 9l9-5 9 5zM5 20h14M6 9v8M10 9v8M14 9v8M18 9v8',aus:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2',tech:'M10 3h4M11 3v6l-6 10a1.500 1.500 0 0 0 1.300 2h11.400a1.500 1.500 0 0 0 1.300-2L13 9V3M8 15h8',health:'M12 20S3 14.500 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 14.500 12 20 12 20z',lit:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',world:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',war:'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM12 8v5M12 16.500v.1',sport:'M4 20l3-3M6 15l9-11 4 3-10 11zM18 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4',film:'M3 9h18v11H3zM3 9l1-5 17 2-1 3M8 5l-1 4M14 5l-1 4',paper:'M4 4h13v16H6a2 2 0 0 1-2-2zM17 9h3v9a2 2 0 0 1-3 2M7 8h7M7 12h7M7 16h4',rashi:'M12 3l2.600 6 6.400.6-4.800 4.300 1.400 6.300L12 17l-5.600 3.200 1.400-6.300L3 9.600 9.400 9z'};
 const nl=(u,i,c,t)=>`<a href="${u}" style="--c:${c}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${IC[i]}"/></svg>${t}</a>`;
@@ -181,10 +202,11 @@ function editions(){
 function route(first){
   const h=location.hash.slice(1),s=h.startsWith('s-')&&S.find(x=>x.id===h.slice(2)),A=$('art-view');
   if(/^\d{4}-\d\d-\d\d$|^(juna|vishe)$/.test(h)){location.replace('epaper.html#'+h);return}
-  const v=h==='sahitya'?'page':h==='arogya'&&H?'health':h==='dharmik'&&D?'dharm':h==='sherbazar'&&B&&K?'bazar':/^novel(-\d+)?$/.test(h)&&N?'novel':'';
-  $('sah').hidden=v!=='page'&&v!=='health'&&v!=='dharm'&&v!=='bazar';A.hidden=!s&&v!=='novel';$('home-view').hidden=!!(s||v);
-  document.title=(s?s.title+' | ':v==='page'?'સાહિત્ય, ફિલ્મ અને રંગમંચ | ':v==='health'?'આરોગ્ય | ':v==='dharm'?'ધર્મ અને સંસ્કૃતિ | ':v==='bazar'?'શેરબજાર અને રોકાણ | ':v?N.title+' | ':'')+'જય ગરવી ગુજરાત'+(s||v?'':': ગુજરાતી સમાચાર');
-  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+(s?home(s.cat):v==='health'?'arogya':v==='dharm'?'dharmik':v==='bazar'?'sherbazar':v?'sahitya':h||'home'))));
+  const v=h==='varsh-2026'&&V?'recap':h==='rashifal-2027'&&V?'vrashi':h==='sahitya'?'page':h==='arogya'&&H?'health':h==='dharmik'&&D?'dharm':h==='sherbazar'&&B&&K?'bazar':/^novel(-\d+)?$/.test(h)&&N?'novel':'';
+  $('sah').hidden=v!=='page'&&v!=='health'&&v!=='dharm'&&v!=='bazar';A.hidden=!s&&v!=='novel';$('vsh').hidden=v!=='recap'&&v!=='vrashi';$('home-view').hidden=!!(s||v);
+  document.title=(v==='recap'||v==='vrashi'?V[v==='recap'?'recap':'rashi'].title+' | ':s?s.title+' | ':v==='page'?'સાહિત્ય, ફિલ્મ અને રંગમંચ | ':v==='health'?'આરોગ્ય | ':v==='dharm'?'ધર્મ અને સંસ્કૃતિ | ':v==='bazar'?'શેરબજાર અને રોકાણ | ':v?N.title+' | ':'')+'જય ગરવી ગુજરાત'+(s||v?'':': ગુજરાતી સમાચાર');
+  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+(s?home(s.cat):v==='recap'?'home':v==='vrashi'?'rashi':v==='health'?'arogya':v==='dharm'?'dharmik':v==='bazar'?'sherbazar':v?'sahitya':h||'home'))));
+  if(v==='recap'||v==='vrashi'){$('vsh').innerHTML=v==='recap'?vrecap(V.recap):vrashi(V.rashi);scrollTo(0,0);return}
   if(v==='page'){
     $('sah').innerHTML=`<h1>સાહિત્ય, ફિલ્મ અને રંગમંચ</h1>${novel()}${['lit','gfilm'].map(k=>{const a=S.filter(x=>x.cat===k);return a.length?`<section class="cat" style="--c:${C[k][1]}"><h2>${C[k][0]}</h2><div class="g">${a.map(card).join('')}</div></section>`:''}).join('')}`;
     scrollTo(0,0);return}
@@ -214,7 +236,7 @@ function route(first){
   const t=h&&h!=='home'&&$(h);if(t)t.scrollIntoView();else if(!first)scrollTo(0,0);
 }
 const get=u=>fetch(u,{cache:'no-store'}).then(r=>r.json());
-Promise.all([get('news.json'),get('novel.json').catch(()=>null),get('health.json').catch(()=>null),get('dharm.json').catch(()=>null),get('market.json').catch(()=>null),get('rokan.json').catch(()=>null)]).then(([d,n,q,r,m,k])=>{N=n;H=q;D=r;B=m;K=k;render(d);route(true);addEventListener('hashchange',()=>route())}).catch(()=>{$('lead').textContent='સમાચાર લોડ થઈ શક્યા નથી. પાનું ફરી ખોલો.'});
+Promise.all([get('news.json'),get('novel.json').catch(()=>null),get('health.json').catch(()=>null),get('dharm.json').catch(()=>null),get('market.json').catch(()=>null),get('rokan.json').catch(()=>null),get('varsh.json').catch(()=>null)]).then(([d,n,q,r,m,k,y])=>{const t=now.toISOString().slice(0,16);if(y&&(t>=y.from&&t<y.to||window.VPREVIEW)){V=y;$('vh').innerHTML=vcard('varsh-2026',y.recap)+vcard('rashifal-2027',y.rashi)}N=n;H=q;D=r;B=m;K=k;render(d);route(true);addEventListener('hashchange',()=>route())}).catch(()=>{$('lead').textContent='સમાચાર લોડ થઈ શક્યા નથી. પાનું ફરી ખોલો.'});
 get('editions.json').then(l=>{ED=l.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.date)).sort((a,b)=>a.date<b.date?1:-1);editions()}).catch(()=>$('epaper').remove());
 }
 </script>
