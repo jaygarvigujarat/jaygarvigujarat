@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-30",
+  "topic": "Bollywood",
+  "pdf": "editions/2026-12-30.pdf",
+  "pages": [
+   "editions/2026-12-30-page-1.jpg",
+   "editions/2026-12-30-page-2.jpg",
+   "editions/2026-12-30-page-3.jpg",
+   "editions/2026-12-30-page-4.jpg",
+   "editions/2026-12-30-page-5.jpg",
+   "editions/2026-12-30-page-6.jpg",
+   "editions/2026-12-30-page-7.jpg"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "topic": "Indian History",
   "pdf": "editions/2026-12-29.pdf",
