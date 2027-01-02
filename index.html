@@ -91,6 +91,8 @@ html{scroll-padding-top:12px}#cats .g,#sah .g{grid-template-columns:repeat(auto-
 .tr a:hover{background:var(--soft);border-color:var(--red)}.tr svg{width:14px;height:14px;color:var(--mut)}
 @media(min-width:1000px){.tr .w{flex-wrap:wrap;height:65px;overflow:hidden;row-gap:20px}}
 </style>
+<style>.kal{background:#e4570f;color:#fff}.kal .w{display:flex;align-items:center;gap:16px 24px;padding-block:16px}.kal img{width:clamp(84px,12vw,128px);height:auto;border:3px solid #fff;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.25)}.kal span{font-weight:600;color:#ffe6a8}.kal h2{font-size:clamp(24px,3.2vw,34px);color:#fff;margin:0}.kal p{margin:2px 0 10px;line-height:1.45}.kb{display:flex;flex-wrap:wrap;gap:8px}.kb a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none}.kb .kd{background:#1b1a17;color:#fff}.kb .kv{background:#fff;color:#1b1a17}.kal a:focus-visible{outline-color:#fff}@media(max-width:560px){.kal .w{gap:12px;padding-block:12px}.kal img{width:64px}.kal p{display:none}.kal h2{font-size:22px}.kb a{min-height:40px;padding:0 12px;font-size:15px}}</style>
+<section class="kal" aria-label="પંચાંગ કેલેન્ડર ૨૦૨૭"><div class="w"><a href="calendar/" tabindex="-1" aria-hidden="true"><img src="calendar/thumbs/2027-00-cover.jpg" width="480" height="640" alt="" loading="lazy"></a><div><span>નવું · મફત ડાઉનલોડ</span><h2>પંચાંગ કેલેન્ડર ૨૦૨૭</h2><p>તિથિ, તહેવાર, એકાદશી અને ભારત-ગુજરાત તથા ઑસ્ટ્રેલિયાની રજાઓ સાથે આખા વર્ષનું ગુજરાતી કેલેન્ડર.</p><div class="kb"><a class="kd" href="calendar/Jay-Garvi-Gujarat-Calendar-2027.pdf" download="Jay Garvi Gujarat Calendar 2027.pdf">PDF ડાઉનલોડ કરો</a><a class="kv" href="calendar/">કેલેન્ડર જુઓ</a></div></div></div></section>
 <div class="w vh" id="vh"></div>
 <section class="tr" id="tr" aria-label="ટ્રેન્ડિંગ વિષયો" hidden><div class="w"></div></section>
 <div class="w top"><div id="lead"></div><div class="now"><h2>તાજા સમાચાર</h2><ol id="now"></ol></div></div>
@@ -148,7 +150,7 @@ footer{background:#1b1a17;color:#f4f0e9;font-size:15px;padding-block:24px}footer
 <section class="w" id="sah" hidden></section>
 <section class="w" id="vsh" hidden></section>
 <article class="art" id="art-view" hidden></article></div>
-<footer><div class="w"><span>તંત્રી: યજુવેન્દ્રસિંહ પરમાર, સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</span><span>સંપર્ક અને સુધારા: jaygarvig@gmail.com</span><a href="epaper.html#vishe">અમારા વિશે</a><a href="#app">ઍપ ડાઉનલોડ કરો</a><span>તસવીરો ફાઇલ તસવીરો છે; ફોટોગ્રાફરનું નામ દરેક સમાચારમાં. કમ્પ્યુટરથી બનાવેલાં ચિત્રો પ્રતીકાત્મક છે.</span></div></footer>
+<footer><div class="w"><span>તંત્રી: યજુવેન્દ્રસિંહ પરમાર, સનશાઇન કોસ્ટ, ઑસ્ટ્રેલિયા</span><span>સંપર્ક અને સુધારા: jaygarvig@gmail.com</span><a href="epaper.html#vishe">અમારા વિશે</a><a href="#app">ઍપ ડાઉનલોડ કરો</a><a href="calendar/">પંચાંગ કેલેન્ડર ૨૦૨૭</a><span>તસવીરો ફાઇલ તસવીરો છે; ફોટોગ્રાફરનું નામ દરેક સમાચારમાં. કમ્પ્યુટરથી બનાવેલાં ચિત્રો પ્રતીકાત્મક છે.</span></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),gd=s=>String(s).replace(/\d/g,d=>'૦૧૨૩૪૫૬૭૮૯'[d]);
